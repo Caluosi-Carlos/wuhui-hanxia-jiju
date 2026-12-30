@@ -2,11 +2,11 @@
  "meta": {
   "created": "2026-12-30 17:57:12",
   "version": "v1",
-  "updated": "2026-12-30 21:57:24"
+  "updated": "2026-12-30 22:19:26"
  },
  "resources": {
-  "main_shiyi": 345,
-  "main_lingxi": 17,
+  "main_shiyi": 905,
+  "main_lingxi": 0,
   "main_cost": 6
  },
  "lines": {
@@ -28,11 +28,11 @@
    "category": 2,
    "poet": "孟浩然",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 3,
+   "collected_count": 3,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 17:57:14",
-   "cand_last_seen": "2026-12-30 21:34:50",
-   "last_collected": "2026-12-30 18:41:20",
+   "cand_last_seen": "2026-12-30 22:11:03",
+   "last_collected": "2026-12-30 22:11:05",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": false,
@@ -60,20 +60,20 @@
    "category": 4,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 16,
+   "collected_count": 2,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 17:57:14",
-   "cand_last_seen": "2026-12-30 21:35:00",
+   "cand_last_seen": "2026-12-30 22:17:54",
    "ocr_alts": [
     "昔人乘黄鹤去此地空余黄鹤楼"
    ],
-   "last_collected": "2026-12-30 18:12:14",
-   "reward_raw": "名不粘：诗意-5",
-   "observed_rhyme_ok": true,
+   "last_collected": "2026-12-30 22:17:55",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
    "observed_sticky_ok": true,
    "actual_rel": "转韵",
    "pred_rhyme": false,
-   "pred_sticky": false,
+   "pred_sticky": true,
    "pred_rel": "转韵"
   },
   "海上生明月天涯共此时": {
@@ -91,9 +91,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 21,
+   "cand_seen": 24,
    "first_seen": "2026-12-30 17:57:14",
-   "cand_last_seen": "2026-12-30 21:36:25",
+   "cand_last_seen": "2026-12-30 22:16:28",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:20:48",
    "reward_raw": "名相粘：灵犀+2",
@@ -123,9 +123,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 5,
+   "cand_seen": 9,
    "first_seen": "2026-12-30 17:58:20",
-   "cand_last_seen": "2026-12-30 21:33:27",
+   "cand_last_seen": "2026-12-30 22:19:05",
    "ocr_alts": [
     "莫愁前路无知已天下谁人不识君"
    ],
@@ -218,9 +218,9 @@
    "poet": "鱼玄机",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 5,
+   "cand_seen": 7,
    "first_seen": "2026-12-30 17:58:36",
-   "cand_last_seen": "2026-12-30 21:37:19",
+   "cand_last_seen": "2026-12-30 22:17:59",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:38:57",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -250,9 +250,9 @@
    "poet": "李峤",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 13,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 17:59:53",
-   "cand_last_seen": "2026-12-30 20:24:14",
+   "cand_last_seen": "2026-12-30 22:16:42",
    "last_collected": "2026-12-30 19:22:28",
    "reward_raw": "名押韵：灵犀+7不粘：诗意-5",
    "observed_rhyme_ok": true,
@@ -278,9 +278,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 22,
+   "cand_seen": 24,
    "first_seen": "2026-12-30 17:59:53",
-   "cand_last_seen": "2026-12-30 20:24:35",
+   "cand_last_seen": "2026-12-30 22:16:50",
    "ocr_alts": [],
    "last_collected": "2026-12-30 20:24:38",
    "reward_raw": "不粘：诗意-5",
@@ -309,18 +309,18 @@
    "category": 6,
    "poet": "李商隐",
    "collected": true,
-   "collected_count": 4,
-   "cand_seen": 12,
+   "collected_count": 5,
+   "cand_seen": 13,
    "first_seen": "2026-12-30 17:59:53",
-   "cand_last_seen": "2026-12-30 21:33:35",
+   "cand_last_seen": "2026-12-30 22:08:26",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 21:33:37",
-   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "last_collected": "2026-12-30 22:08:27",
+   "reward_raw": "押韵：灵犀+7 相粘：灵犀+2",
    "observed_rhyme_ok": true,
-   "observed_sticky_ok": false,
+   "observed_sticky_ok": true,
    "actual_rel": "押韵",
    "pred_rhyme": true,
-   "pred_sticky": false,
+   "pred_sticky": true,
    "pred_rel": "押韵"
   },
   "忽如一夜春风来千树万树梨花开": {
@@ -369,16 +369,16 @@
    "category": 6,
    "poet": "常建",
    "collected": true,
-   "collected_count": 3,
-   "cand_seen": 6,
+   "collected_count": 4,
+   "cand_seen": 7,
    "first_seen": "2026-12-30 17:59:56",
-   "cand_last_seen": "2026-12-30 20:23:26",
-   "last_collected": "2026-12-30 20:23:29",
-   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "cand_last_seen": "2026-12-30 22:09:30",
+   "last_collected": "2026-12-30 22:09:31",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
    "observed_rhyme_ok": true,
-   "observed_sticky_ok": true,
+   "observed_sticky_ok": false,
    "pred_rhyme": true,
-   "pred_sticky": true,
+   "pred_sticky": false,
    "ocr_alts": [],
    "actual_rel": "押韵",
    "pred_rel": "押韵"
@@ -402,9 +402,9 @@
    "poet": "骆宾王",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 18:00:12",
-   "cand_last_seen": "2026-12-30 18:40:06",
+   "cand_last_seen": "2026-12-30 22:19:14",
    "last_collected": "2026-12-30 18:40:12",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
    "observed_rhyme_ok": true,
@@ -424,24 +424,27 @@
     7
    ],
    "type": 1,
-   "type_src": "pinyin",
+   "type_src": "observed_mismatch",
    "effects": {},
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 17,
+   "collected_count": 2,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:00:28",
-   "cand_last_seen": "2026-12-30 21:56:30",
+   "cand_last_seen": "2026-12-30 22:16:14",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 19:18:00",
-   "reward_raw": "名押韵：灵犀+7不粘：诗意-5",
+   "last_collected": "2026-12-30 22:16:16",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
-   "observed_sticky_ok": false,
+   "observed_sticky_ok": true,
    "actual_rel": "押韵",
    "pred_rhyme": true,
    "pred_sticky": false,
-   "pred_rel": "押韵"
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
   },
   "清明时节雨纷纷路上行人欲断魂": {
    "text": "清明时节雨纷纷路上行人欲断魂",
@@ -517,9 +520,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 33,
+   "cand_seen": 35,
    "first_seen": "2026-12-30 18:00:46",
-   "cand_last_seen": "2026-12-30 21:26:58",
+   "cand_last_seen": "2026-12-30 22:09:43",
    "actual_rel": "出韵",
    "reward_raw": "名相粘：灵犀+2出韵：集句消耗提升",
    "observed_sticky_ok": true,
@@ -543,9 +546,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 25,
+   "cand_seen": 29,
    "first_seen": "2026-12-30 18:00:46",
-   "cand_last_seen": "2026-12-30 21:55:33",
+   "cand_last_seen": "2026-12-30 22:19:10",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:12:56",
    "reward_raw": "名押韵：灵犀+7不粘：诗意-5",
@@ -571,9 +574,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 36,
+   "cand_seen": 39,
    "first_seen": "2026-12-30 18:00:50",
-   "cand_last_seen": "2026-12-30 21:37:24"
+   "cand_last_seen": "2026-12-30 22:17:02"
   },
   "草木有本心何求美人折": {
    "text": "草木有本心何求美人折",
@@ -594,9 +597,9 @@
    "poet": "张九龄",
    "collected": true,
    "collected_count": 3,
-   "cand_seen": 12,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:00:53",
-   "cand_last_seen": "2026-12-30 21:34:49",
+   "cand_last_seen": "2026-12-30 22:19:01",
    "ocr_alts": [],
    "last_collected": "2026-12-30 20:23:54",
    "reward_raw": "不粘：诗意-5",
@@ -658,9 +661,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 5,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 17:59:56",
-   "cand_last_seen": "2026-12-30 20:24:19",
+   "cand_last_seen": "2026-12-30 22:19:05",
    "ocr_fixed_from": "寒落古行宫宫花寂寞红",
    "last_collected": "2026-12-30 18:46:41",
    "actual_rel": "押韵",
@@ -691,9 +694,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 27,
+   "cand_seen": 28,
    "first_seen": "2026-12-30 18:00:12",
-   "cand_last_seen": "2026-12-30 20:24:17",
+   "cand_last_seen": "2026-12-30 22:19:10",
    "ocr_fixed_from": "两个黄鹏鸣翠柳一行白鹭上青天",
    "ocr_alts": [
     "两个黄鸣翠柳一行白鹭上青天",
@@ -722,9 +725,9 @@
    "poet": "温庭筠",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 15,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 18:00:28",
-   "cand_last_seen": "2026-12-30 21:36:46",
+   "cand_last_seen": "2026-12-30 22:16:41",
    "ocr_fixed_from": "玲珑殷子安红豆入骨相思知不知",
    "actual_rel": "转韵",
    "reward_raw": "不粘：诗意-5",
@@ -755,9 +758,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 14,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 18:00:50",
-   "cand_last_seen": "2026-12-30 21:36:34",
+   "cand_last_seen": "2026-12-30 22:19:08",
    "ocr_fixed_from": "独坐幽堂里弹琴复长啸",
    "ocr_alts": [
     "独坐幽黛里弹琴复长啸"
@@ -789,24 +792,24 @@
    "category": 6,
    "poet": "刘长卿",
    "collected": true,
-   "collected_count": 3,
-   "cand_seen": 13,
+   "collected_count": 4,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:00:31",
-   "cand_last_seen": "2026-12-30 21:35:17",
+   "cand_last_seen": "2026-12-30 22:09:57",
    "ocr_alts": [
     "柴门闻犬风雪夜归人",
     "柴门闻犬吹风雪夜归人",
     "柴门闻大吹风雪夜归人"
    ],
-   "last_collected": "2026-12-30 21:35:19",
-   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
-   "observed_rhyme_ok": true,
+   "last_collected": "2026-12-30 22:09:59",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
    "observed_sticky_ok": true,
-   "pred_rhyme": true,
+   "pred_rhyme": false,
    "pred_sticky": true,
    "ocr_fixed_from": "柴门闻犬吹风雪夜归人",
-   "actual_rel": "押韵",
-   "pred_rel": "押韵"
+   "actual_rel": "转韵",
+   "pred_rel": "转韵"
   },
   "举头望明月荡胸生曾云": {
    "text": "举头望明月荡胸生曾云",
@@ -823,10 +826,10 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 5,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 17:45:00",
    "note": "建库前手动集得，效果未知",
-   "cand_last_seen": "2026-12-30 21:36:08",
+   "cand_last_seen": "2026-12-30 22:16:18",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:59:51",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -856,12 +859,12 @@
    "poet": "元稹",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 13,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 17:45:00",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": false,
    "note": "建库前手动集得",
-   "cand_last_seen": "2026-12-30 19:20:07",
+   "cand_last_seen": "2026-12-30 22:16:22",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:20:11",
    "reward_raw": "名押韵：灵犀+7不粘：诗意-5",
@@ -917,9 +920,9 @@
    "poet": "杜牧",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 8,
+   "cand_seen": 9,
    "first_seen": "2026-12-30 18:05:03",
-   "cand_last_seen": "2026-12-30 21:37:20",
+   "cand_last_seen": "2026-12-30 22:16:49",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:44:52",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -947,20 +950,23 @@
    "category": 3,
    "poet": "胡令能",
    "collected": true,
-   "collected_count": 3,
-   "cand_seen": 7,
+   "collected_count": 4,
+   "cand_seen": 8,
    "first_seen": "2026-12-30 18:05:03",
-   "cand_last_seen": "2026-12-30 21:54:56",
+   "cand_last_seen": "2026-12-30 22:09:49",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 20:15:05",
+   "last_collected": "2026-12-30 22:09:51",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": true,
    "actual_rel": "押韵",
    "pred_rhyme": true,
-   "pred_sticky": true,
+   "pred_sticky": false,
    "pred_rel": "押韵",
-   "category_src": "inferred"
+   "category_src": "inferred",
+   "calib": {
+    "sticky_mismatch": true
+   }
   },
   "谁知盘中餐粒粒皆辛苦": {
    "text": "谁知盘中餐粒粒皆辛苦",
@@ -981,9 +987,9 @@
    "poet": "李绅",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 27,
+   "cand_seen": 28,
    "first_seen": "2026-12-30 18:05:03",
-   "cand_last_seen": "2026-12-30 21:34:02",
+   "cand_last_seen": "2026-12-30 22:09:39",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:12:33",
    "reward_raw": "名不粘：诗意-5",
@@ -1011,23 +1017,21 @@
    "category": 1,
    "poet": "许浑",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 15,
+   "collected_count": 2,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:05:07",
-   "cand_last_seen": "2026-12-30 21:35:31",
+   "cand_last_seen": "2026-12-30 22:12:19",
    "ocr_alts": [
     "溪云初起日沉阁门山雨欲来风满楼"
    ],
-   "last_collected": "2026-12-30 18:06:13",
-   "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
-   "observed_rhyme_ok": true,
+   "last_collected": "2026-12-30 22:12:21",
+   "reward_raw": "相粘：灵犀+2 出韵：集句消耗提升",
+   "observed_rhyme_ok": false,
    "observed_sticky_ok": true,
-   "pred_rhyme": true,
-   "pred_sticky": false,
-   "calib": {
-    "sticky_mismatch": true
-   },
-   "actual_rel": "押韵"
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "actual_rel": "出韵",
+   "pred_rel": "出韵"
   },
   "秋草独寻人去后寒林空见日斜时": {
    "text": "秋草独寻人去后寒林空见日斜时",
@@ -1073,12 +1077,12 @@
    "category": null,
    "poet": "鱼玄机",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 17,
+   "collected_count": 3,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:05:10",
-   "cand_last_seen": "2026-12-30 21:19:09",
+   "cand_last_seen": "2026-12-30 22:11:31",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 21:19:11",
+   "last_collected": "2026-12-30 22:11:33",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": true,
@@ -1135,9 +1139,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 18,
+   "cand_seen": 19,
    "first_seen": "2026-12-30 18:05:14",
-   "cand_last_seen": "2026-12-30 21:37:27",
+   "cand_last_seen": "2026-12-30 22:17:12",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:21:15",
    "reward_raw": "名不粘：诗意-5",
@@ -1167,9 +1171,9 @@
    "poet": "常建",
    "collected": true,
    "collected_count": 3,
-   "cand_seen": 4,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 18:05:14",
-   "cand_last_seen": "2026-12-30 20:03:25",
+   "cand_last_seen": "2026-12-30 22:18:16",
    "ocr_alts": [],
    "last_collected": "2026-12-30 20:03:28",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
@@ -1199,9 +1203,9 @@
    "poet": "贾岛",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 10,
+   "cand_seen": 12,
    "first_seen": "2026-12-30 18:05:17",
-   "cand_last_seen": "2026-12-30 19:09:41",
+   "cand_last_seen": "2026-12-30 22:19:20",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:09:44",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -1227,9 +1231,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 17,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:05:24",
-   "cand_last_seen": "2026-12-30 20:24:35",
+   "cand_last_seen": "2026-12-30 22:11:42",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:14:56",
    "reward_raw": "名相粘：灵犀+2出韵：集句消耗提升",
@@ -1261,9 +1265,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 24,
+   "cand_seen": 27,
    "first_seen": "2026-12-30 18:05:27",
-   "cand_last_seen": "2026-12-30 21:19:00",
+   "cand_last_seen": "2026-12-30 22:19:14",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:19:02",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -1289,9 +1293,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 30,
+   "cand_seen": 31,
    "first_seen": "2026-12-30 18:05:47",
-   "cand_last_seen": "2026-12-30 21:36:45",
+   "cand_last_seen": "2026-12-30 22:17:21",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:27:02",
    "reward_raw": "不粘：诗意-5出韵：集句消耗提升",
@@ -1321,9 +1325,9 @@
    "poet": "岑参",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 7,
+   "cand_seen": 8,
    "first_seen": "2026-12-30 18:05:47",
-   "cand_last_seen": "2026-12-30 21:37:17",
+   "cand_last_seen": "2026-12-30 22:18:31",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:45:23",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
@@ -1353,9 +1357,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 12,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:05:54",
-   "cand_last_seen": "2026-12-30 21:35:52",
+   "cand_last_seen": "2026-12-30 22:18:29",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:35:54",
    "reward_raw": "相粘：灵犀+2",
@@ -1380,18 +1384,18 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 13,
+   "collected_count": 3,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:05:54",
-   "cand_last_seen": "2026-12-30 20:16:59",
+   "cand_last_seen": "2026-12-30 22:08:06",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 20:17:02",
-   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "last_collected": "2026-12-30 22:08:08",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
-   "observed_sticky_ok": false,
+   "observed_sticky_ok": true,
    "actual_rel": "押韵",
    "pred_rhyme": true,
-   "pred_sticky": false,
+   "pred_sticky": true,
    "pred_rel": "押韵"
   },
   "春种一粒粟秋收万颗子": {
@@ -1428,9 +1432,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 11,
+   "cand_seen": 12,
    "first_seen": "2026-12-30 18:06:03",
-   "cand_last_seen": "2026-12-30 21:17:42",
+   "cand_last_seen": "2026-12-30 22:10:33",
    "actual_rel": "押韵",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
@@ -1486,9 +1490,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 14,
+   "cand_seen": 17,
    "first_seen": "2026-12-30 18:06:07",
-   "cand_last_seen": "2026-12-30 20:16:52",
+   "cand_last_seen": "2026-12-30 22:18:58",
    "ocr_alts": [],
    "last_collected": "2026-12-30 20:16:55",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -1545,9 +1549,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 16,
+   "cand_seen": 17,
    "first_seen": "2026-12-30 18:06:23",
-   "cand_last_seen": "2026-12-30 21:36:25",
+   "cand_last_seen": "2026-12-30 22:11:03",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:36:27",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -1609,9 +1613,9 @@
    "poet": "刘禹锡",
    "collected": true,
    "collected_count": 3,
-   "cand_seen": 16,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:06:27",
-   "cand_last_seen": "2026-12-30 21:26:58",
+   "cand_last_seen": "2026-12-30 22:18:50",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:27:00",
    "reward_raw": "不粘：诗意-5",
@@ -1637,9 +1641,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 29,
+   "cand_seen": 32,
    "first_seen": "2026-12-30 18:06:31",
-   "cand_last_seen": "2026-12-30 21:56:41",
+   "cand_last_seen": "2026-12-30 22:18:50",
    "actual_rel": "押韵",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
@@ -1674,9 +1678,9 @@
    "poet": "王之涣",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 15,
+   "cand_seen": 17,
    "first_seen": "2026-12-30 18:06:35",
-   "cand_last_seen": "2026-12-30 21:35:21",
+   "cand_last_seen": "2026-12-30 22:19:20",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:19:13",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -1701,19 +1705,19 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 9,
+   "collected_count": 2,
+   "cand_seen": 10,
    "first_seen": "2026-12-30 18:06:51",
-   "cand_last_seen": "2026-12-30 21:55:02",
+   "cand_last_seen": "2026-12-30 22:08:21",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 19:01:53",
-   "reward_raw": "名不粘：诗意-5",
-   "observed_rhyme_ok": false,
-   "observed_sticky_ok": false,
-   "actual_rel": "转韵",
-   "pred_rhyme": false,
-   "pred_sticky": false,
-   "pred_rel": "转韵"
+   "last_collected": "2026-12-30 22:08:23",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
   },
   "浓艳香露里美人清镜中": {
    "text": "浓艳香露里美人清镜中",
@@ -1766,19 +1770,19 @@
    "category": 4,
    "poet": "温庭筠",
    "collected": true,
-   "collected_count": 4,
-   "cand_seen": 8,
+   "collected_count": 5,
+   "cand_seen": 9,
    "first_seen": "2026-12-30 18:06:54",
-   "cand_last_seen": "2026-12-30 21:34:26",
+   "cand_last_seen": "2026-12-30 22:09:35",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 21:34:28",
-   "reward_raw": "相粘：灵犀+2",
-   "observed_rhyme_ok": false,
+   "last_collected": "2026-12-30 22:09:37",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
    "observed_sticky_ok": true,
-   "actual_rel": "转韵",
-   "pred_rhyme": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
    "pred_sticky": true,
-   "pred_rel": "转韵",
+   "pred_rel": "押韵",
    "effect_src": "用户确认"
   },
   "黑云压城城欲摧甲光向日金鳞开": {
@@ -1796,9 +1800,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 23,
+   "cand_seen": 24,
    "first_seen": "2026-12-30 18:06:54",
-   "cand_last_seen": "2026-12-30 21:57:00",
+   "cand_last_seen": "2026-12-30 22:18:22",
    "actual_rel": "出韵",
    "reward_raw": "名相粘：灵犀+2出韵：集句消耗提升",
    "observed_sticky_ok": true,
@@ -1824,22 +1828,19 @@
    "category": 1,
    "poet": "",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 10,
+   "collected_count": 3,
+   "cand_seen": 11,
    "first_seen": "2026-12-30 18:06:58",
-   "cand_last_seen": "2026-12-30 21:55:18",
+   "cand_last_seen": "2026-12-30 22:08:35",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 19:05:26",
-   "reward_raw": "名押韵：灵犀+7不粘：诗意-5",
+   "last_collected": "2026-12-30 22:08:37",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": false,
    "actual_rel": "押韵",
    "pred_rhyme": true,
-   "pred_sticky": true,
-   "pred_rel": "押韵",
-   "calib": {
-    "sticky_mismatch": true
-   }
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "日暮乡关何处是烟波江上使人愁": {
    "text": "日暮乡关何处是烟波江上使人愁",
@@ -1860,9 +1861,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 17,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:07:01",
-   "cand_last_seen": "2026-12-30 21:37:10",
+   "cand_last_seen": "2026-12-30 22:10:06",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:18:19",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -1888,9 +1889,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 33,
+   "cand_seen": 36,
    "first_seen": "2026-12-30 18:07:01",
-   "cand_last_seen": "2026-12-30 21:34:11",
+   "cand_last_seen": "2026-12-30 22:18:34",
    "ocr_alts": [],
    "last_collected": "2026-12-30 20:24:25",
    "reward_raw": "不粘：诗意-5",
@@ -1916,9 +1917,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 22,
+   "cand_seen": 24,
    "first_seen": "2026-12-30 18:07:21",
-   "cand_last_seen": "2026-12-30 20:24:28"
+   "cand_last_seen": "2026-12-30 22:18:25"
   },
   "呼儿将出换美酒与尔同销万古愁": {
    "text": "呼儿将出换美酒与尔同销万古愁",
@@ -1967,9 +1968,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 11,
+   "cand_seen": 15,
    "first_seen": "2026-12-30 18:11:39",
-   "cand_last_seen": "2026-12-30 21:56:37",
+   "cand_last_seen": "2026-12-30 22:11:59",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:10:53",
    "reward_raw": "名不粘：诗意-5",
@@ -2030,9 +2031,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 23,
+   "cand_seen": 24,
    "first_seen": "2026-12-30 18:11:43",
-   "cand_last_seen": "2026-12-30 20:24:03"
+   "cand_last_seen": "2026-12-30 22:09:34"
   },
   "滕王高阁临江渚佩玉鸣鸾罢歌舞": {
    "text": "滕王高阁临江渚佩玉鸣鸾罢歌舞",
@@ -2052,7 +2053,7 @@
    "poet": "王勃",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 41,
+   "cand_seen": 44,
    "first_seen": "2026-12-30 18:11:50",
    "ocr_alts": [
     "滕王高阁临江猪佩玉鸣弯罢歌舞",
@@ -2066,7 +2067,7 @@
    "pred_rhyme": false,
    "pred_sticky": false,
    "pred_rel": "转韵",
-   "cand_last_seen": "2026-12-30 21:55:41"
+   "cand_last_seen": "2026-12-30 22:17:03"
   },
   "春眠不觉晓处处闻啼鸟": {
    "text": "春眠不觉晓处处闻啼鸟",
@@ -2083,9 +2084,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 20,
+   "cand_seen": 24,
    "first_seen": "2026-12-30 18:12:00",
-   "cand_last_seen": "2026-12-30 21:17:31",
+   "cand_last_seen": "2026-12-30 22:18:43",
    "ocr_alts": [
     "春眠不觉晓处处闻鸟"
    ],
@@ -2144,9 +2145,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 31,
+   "cand_seen": 32,
    "first_seen": "2026-12-30 18:12:04",
-   "cand_last_seen": "2026-12-30 21:36:41",
+   "cand_last_seen": "2026-12-30 22:10:02",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:36:43",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -2172,9 +2173,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 22,
+   "cand_seen": 25,
    "first_seen": "2026-12-30 18:12:04",
-   "cand_last_seen": "2026-12-30 21:56:37",
+   "cand_last_seen": "2026-12-30 22:18:32",
    "actual_rel": "转韵",
    "reward_raw": "相粘：灵犀+2",
    "observed_rhyme_ok": false,
@@ -2202,9 +2203,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 13,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 18:12:07",
-   "cand_last_seen": "2026-12-30 21:36:51",
+   "cand_last_seen": "2026-12-30 22:19:09",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:17:01",
    "reward_raw": "名押韵：灵犀+7不粘：诗意-5",
@@ -2230,15 +2231,24 @@
    },
    "category": null,
    "poet": "张志和",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 30,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 32,
    "first_seen": "2026-12-30 18:12:43",
-   "cand_last_seen": "2026-12-30 21:34:25",
+   "cand_last_seen": "2026-12-30 22:12:11",
    "ocr_alts": [
-    "青笠绿衣斜风细雨不须归"
+    "青笠绿衣斜风细雨不须归",
+    "青箸笠绿蓑衣斜风细雨不须归"
    ],
-   "effect_src": "用户确认"
+   "effect_src": "用户确认",
+   "last_collected": "2026-12-30 22:12:13",
+   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "飞流直下三千尺疑是银河落九天": {
    "text": "飞流直下三千尺疑是银河落九天",
@@ -2255,9 +2265,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 6,
+   "cand_seen": 9,
    "first_seen": "2026-12-30 18:12:50",
-   "cand_last_seen": "2026-12-30 19:02:29",
+   "cand_last_seen": "2026-12-30 22:17:03",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:02:32",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -2283,9 +2293,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 25,
+   "cand_seen": 27,
    "first_seen": "2026-12-30 18:12:50",
-   "cand_last_seen": "2026-12-30 19:27:00"
+   "cand_last_seen": "2026-12-30 22:12:25"
   },
   "无边落木萧萧下不尽长江滚滚来": {
    "text": "无边落木萧萧下不尽长江滚滚来",
@@ -2330,9 +2340,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 18,
+   "cand_seen": 22,
    "first_seen": "2026-12-30 18:13:04",
-   "cand_last_seen": "2026-12-30 21:55:13",
+   "cand_last_seen": "2026-12-30 22:17:58",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:23:38",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -2361,7 +2371,7 @@
    "poet": "鱼玄机",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 32,
+   "cand_seen": 33,
    "first_seen": "2026-12-30 18:13:11",
    "ocr_alts": [
     "茫范九陌无知己暮去朝来典绣衣"
@@ -2374,7 +2384,7 @@
    "pred_rhyme": true,
    "pred_sticky": true,
    "pred_rel": "押韵",
-   "cand_last_seen": "2026-12-30 21:19:14",
+   "cand_last_seen": "2026-12-30 22:18:30",
    "effect_src": "用户确认"
   },
   "男儿何不带吴钩收取关山五十州": {
@@ -2396,9 +2406,9 @@
    "poet": "李贺",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 7,
+   "cand_seen": 8,
    "first_seen": "2026-12-30 18:05:27",
-   "cand_last_seen": "2026-12-30 21:33:25",
+   "cand_last_seen": "2026-12-30 22:09:53",
    "ocr_alts": [
     "男儿何不带吴钧收取关山五十州"
    ],
@@ -2429,9 +2439,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 4,
+   "cand_seen": 7,
    "first_seen": "2026-12-30 18:14:51",
-   "cand_last_seen": "2026-12-30 20:23:06",
+   "cand_last_seen": "2026-12-30 22:18:23",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:39:53",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
@@ -2457,9 +2467,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 15,
+   "cand_seen": 17,
    "first_seen": "2026-12-30 18:14:55",
-   "cand_last_seen": "2026-12-30 21:56:42",
+   "cand_last_seen": "2026-12-30 22:18:29",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:15:30",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -2489,9 +2499,9 @@
    "poet": "王绩",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 14,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 18:15:03",
-   "cand_last_seen": "2026-12-30 21:36:19",
+   "cand_last_seen": "2026-12-30 22:17:44",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:48:07",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
@@ -2552,9 +2562,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 20,
+   "cand_seen": 21,
    "first_seen": "2026-12-30 18:15:53",
-   "cand_last_seen": "2026-12-30 21:34:49",
+   "cand_last_seen": "2026-12-30 22:09:57",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:12:15",
    "reward_raw": "名不粘：诗意-5",
@@ -2583,9 +2593,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 24,
+   "cand_seen": 28,
    "first_seen": "2026-12-30 18:15:56",
-   "cand_last_seen": "2026-12-30 21:55:17",
+   "cand_last_seen": "2026-12-30 22:18:45",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:24:29",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -2615,9 +2625,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 3,
-   "cand_seen": 9,
+   "cand_seen": 10,
    "first_seen": "2026-12-30 18:15:56",
-   "cand_last_seen": "2026-12-30 21:33:47",
+   "cand_last_seen": "2026-12-30 22:12:17",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:15:25",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
@@ -2678,9 +2688,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 31,
+   "cand_seen": 32,
    "first_seen": "2026-12-30 18:16:17",
-   "cand_last_seen": "2026-12-30 21:15:04",
+   "cand_last_seen": "2026-12-30 22:19:21",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:15:06",
    "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
@@ -2709,9 +2719,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 15,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 18:16:41",
-   "cand_last_seen": "2026-12-30 21:56:31",
+   "cand_last_seen": "2026-12-30 22:10:42",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:10:12",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -2737,9 +2747,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 12,
+   "cand_seen": 13,
    "first_seen": "2026-12-30 18:16:47",
-   "cand_last_seen": "2026-12-30 21:34:11",
+   "cand_last_seen": "2026-12-30 22:18:23",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:20:30",
    "reward_raw": "不粘：诗意-5出韵：集句消耗提开",
@@ -2768,9 +2778,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 11,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:16:47",
-   "cand_last_seen": "2026-12-30 21:56:07",
+   "cand_last_seen": "2026-12-30 22:18:43",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:07:32",
    "reward_raw": "名相粘：灵犀+2",
@@ -2796,9 +2806,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 34,
+   "cand_seen": 35,
    "first_seen": "2026-12-30 18:16:51",
-   "cand_last_seen": "2026-12-30 21:34:11"
+   "cand_last_seen": "2026-12-30 22:11:16"
   },
   "疏散未闲终遂愿盛衰空见本来心": {
    "text": "疏散未闲终遂愿盛衰空见本来心",
@@ -2849,9 +2859,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 9,
+   "cand_seen": 11,
    "first_seen": "2026-12-30 18:20:21",
-   "cand_last_seen": "2026-12-30 21:37:26",
+   "cand_last_seen": "2026-12-30 22:08:48",
    "ocr_alts": [],
    "last_collected": "2026-12-30 18:57:11",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -2911,9 +2921,9 @@
    "poet": "温庭筠",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 31,
+   "cand_seen": 32,
    "first_seen": "2026-12-30 18:21:25",
-   "cand_last_seen": "2026-12-30 21:56:31",
+   "cand_last_seen": "2026-12-30 22:18:30",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:22:42",
    "reward_raw": "名相粘：灵犀+2",
@@ -2971,19 +2981,19 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 44,
+   "collected_count": 2,
+   "cand_seen": 45,
    "first_seen": "2026-12-30 18:22:14",
-   "cand_last_seen": "2026-12-30 21:36:34",
+   "cand_last_seen": "2026-12-30 22:12:02",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 21:36:36",
-   "reward_raw": "相粘：灵犀+2",
+   "last_collected": "2026-12-30 22:12:04",
+   "reward_raw": "相粘：灵犀+2 出韵：集句消耗提升",
    "observed_rhyme_ok": false,
    "observed_sticky_ok": true,
-   "actual_rel": "转韵",
+   "actual_rel": "出韵",
    "pred_rhyme": false,
    "pred_sticky": true,
-   "pred_rel": "转韵"
+   "pred_rel": "出韵"
   },
   "报君黄金台上意提携玉龙为君死": {
    "text": "报君黄金台上意提携玉龙为君死",
@@ -3000,9 +3010,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 13,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:24:34",
-   "cand_last_seen": "2026-12-30 20:24:33",
+   "cand_last_seen": "2026-12-30 22:18:55",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:10:00",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -3062,7 +3072,7 @@
    "poet": "韦应物",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 15,
+   "cand_seen": 16,
    "first_seen": "2026-12-30 18:25:14",
    "ocr_alts": [
     "独怜幽草涧边生上有黄深树鸣",
@@ -3077,7 +3087,7 @@
    "pred_sticky": false,
    "pred_rel": "押韵",
    "ocr_fixed_from": "独怜幽草润边生上有黄鹏深树鸣",
-   "cand_last_seen": "2026-12-30 21:19:13"
+   "cand_last_seen": "2026-12-30 22:17:51"
   },
   "大漠孤烟直长河落日圆": {
    "text": "大漠孤烟直长河落日圆",
@@ -3097,24 +3107,24 @@
    "category": 5,
    "poet": "",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 11,
+   "collected_count": 3,
+   "cand_seen": 12,
    "first_seen": "2026-12-30 18:05:27",
-   "cand_last_seen": "2026-12-30 20:24:32",
+   "cand_last_seen": "2026-12-30 22:10:37",
    "ocr_fixed_from": "大漠狐烟直长河落日圆",
-   "actual_rel": "转韵",
-   "reward_raw": "名相粘：灵犀+2",
-   "last_collected": "2026-12-30 19:03:50",
+   "actual_rel": "押韵",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "last_collected": "2026-12-30 22:10:39",
    "ocr_alts": [
     "大漠抓烟直长河落日圆",
     "大漠狐烟直长河落日圆"
    ],
    "category_src": "inferred",
-   "observed_rhyme_ok": false,
+   "observed_rhyme_ok": true,
    "observed_sticky_ok": true,
-   "pred_rhyme": false,
+   "pred_rhyme": true,
    "pred_sticky": true,
-   "pred_rel": "转韵"
+   "pred_rel": "押韵"
   },
   "自古逢秋悲寂寥我言秋日胜春朝": {
    "text": "自古逢秋悲寂寥我言秋日胜春朝",
@@ -3131,9 +3141,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 25,
+   "cand_seen": 29,
    "first_seen": "2026-12-30 18:12:58",
-   "cand_last_seen": "2026-12-30 21:55:41",
+   "cand_last_seen": "2026-12-30 22:19:21",
    "ocr_fixed_from": "自古逢秋悲寂寒我言秋日胜春朝",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:18:07",
@@ -3224,18 +3234,18 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 16,
+   "collected_count": 2,
+   "cand_seen": 17,
    "first_seen": "2026-12-30 18:32:22",
-   "cand_last_seen": "2026-12-30 20:24:33",
+   "cand_last_seen": "2026-12-30 22:15:56",
    "ocr_alts": [],
-   "last_collected": "2026-12-30 19:17:46",
-   "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
+   "last_collected": "2026-12-30 22:15:58",
+   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
    "observed_rhyme_ok": true,
-   "observed_sticky_ok": true,
+   "observed_sticky_ok": false,
    "actual_rel": "押韵",
    "pred_rhyme": true,
-   "pred_sticky": true,
+   "pred_sticky": false,
    "pred_rel": "押韵"
   },
   "贞妇贵殉夫舍生亦如此": {
@@ -3257,9 +3267,9 @@
    "poet": "孟郊",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 16,
+   "cand_seen": 17,
    "first_seen": "2026-12-30 18:05:24",
-   "cand_last_seen": "2026-12-30 20:23:26",
+   "cand_last_seen": "2026-12-30 22:18:47",
    "ocr_alts": [
     "贞妇贵伺夫舍生亦如此",
     "贞妇贵夫舍生亦如此"
@@ -3293,9 +3303,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 17,
+   "cand_seen": 21,
    "first_seen": "2026-12-30 18:16:34",
-   "cand_last_seen": "2026-12-30 21:33:51",
+   "cand_last_seen": "2026-12-30 22:18:26",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:22:01",
    "reward_raw": "名不粘：诗意-5",
@@ -3356,26 +3366,23 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 11,
+   "collected_count": 3,
+   "cand_seen": 12,
    "first_seen": "2026-12-30 18:16:17",
-   "cand_last_seen": "2026-12-30 21:35:41",
+   "cand_last_seen": "2026-12-30 22:08:14",
    "ocr_fixed_from": "美笛何须忽杨柳春风不度玉门关",
    "actual_rel": "押韵",
-   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
-   "observed_sticky_ok": false,
-   "last_collected": "2026-12-30 21:35:43",
+   "observed_sticky_ok": true,
+   "last_collected": "2026-12-30 22:08:16",
    "ocr_alts": [
     "羌笛何须忽杨柳春风不度玉门关",
     "关笛何须恕杨柳春风不度玉门关"
    ],
    "pred_rhyme": true,
    "pred_sticky": true,
-   "pred_rel": "押韵",
-   "calib": {
-    "sticky_mismatch": true
-   }
+   "pred_rel": "押韵"
   },
   "孤鸿海上来池潢不敢顾": {
    "text": "孤鸿海上来池潢不敢顾",
@@ -3390,12 +3397,21 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 35,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 36,
    "first_seen": "2026-12-30 18:24:08",
-   "cand_last_seen": "2026-12-30 21:56:25",
-   "ocr_fixed_from": "狐鸿海上来池潢不敢顾"
+   "cand_last_seen": "2026-12-30 22:18:06",
+   "ocr_fixed_from": "狐鸿海上来池潢不敢顾",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:18:08",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "叶下洞庭初思君万里余": {
    "text": "叶下洞庭初思君万里余",
@@ -3412,9 +3428,9 @@
    "poet": "上官婉儿",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 32,
+   "cand_seen": 35,
    "first_seen": "2026-12-30 18:06:35",
-   "cand_last_seen": "2026-12-30 21:55:52",
+   "cand_last_seen": "2026-12-30 22:18:27",
    "ocr_fixed_from": "叶下洞庭初厂思君万里涂",
    "actual_rel": "押韵",
    "reward_raw": "名押韵：灵犀+7相粘：灵犀+2",
@@ -3475,9 +3491,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 8,
+   "cand_seen": 10,
    "first_seen": "2026-12-30 18:05:51",
-   "cand_last_seen": "2026-12-30 21:35:46",
+   "cand_last_seen": "2026-12-30 22:12:11",
    "ocr_alts": [
     "夜闻猛雨判花尽寒恋重衰觉梦多"
    ],
@@ -3506,9 +3522,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 3,
-   "cand_seen": 13,
+   "cand_seen": 14,
    "first_seen": "2026-12-30 18:05:43",
-   "cand_last_seen": "2026-12-30 21:34:03",
+   "cand_last_seen": "2026-12-30 22:18:37",
    "ocr_fixed_from": "云横秦岭家何在雪雪拥蓝关马不前",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:34:05",
@@ -3535,9 +3551,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 2,
-   "cand_seen": 4,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 19:00:23",
-   "cand_last_seen": "2026-12-30 21:54:47",
+   "cand_last_seen": "2026-12-30 22:19:04",
    "actual_rel": "转韵",
    "reward_raw": "不粘：诗意-5",
    "observed_rhyme_ok": false,
@@ -3564,14 +3580,14 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 2,
-   "cand_seen": 10,
+   "collected_count": 3,
+   "cand_seen": 11,
    "first_seen": "2026-12-30 18:13:04",
-   "cand_last_seen": "2026-12-30 21:56:11",
+   "cand_last_seen": "2026-12-30 22:10:13",
    "ocr_alts": [
     "月落马啼霜满天江枫渔火对愁眠"
    ],
-   "last_collected": "2026-12-30 21:15:20",
+   "last_collected": "2026-12-30 22:10:15",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": true,
@@ -3596,7 +3612,7 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 11,
+   "cand_seen": 13,
    "first_seen": "2026-12-30 18:12:23",
    "ocr_alts": [
     "遥伶故园菊应傍战场开"
@@ -3615,7 +3631,7 @@
      "出韵"
     ]
    },
-   "cand_last_seen": "2026-12-30 19:07:09"
+   "cand_last_seen": "2026-12-30 22:19:19"
   },
   "淮南一叶下自觉洞庭波": {
    "text": "淮南一叶下自觉洞庭波",
@@ -3661,7 +3677,7 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 17,
+   "cand_seen": 18,
    "first_seen": "2026-12-30 18:05:07",
    "ocr_alts": [
     "念天地之悠悠独炝然而滞下",
@@ -3676,7 +3692,7 @@
    "pred_sticky": false,
    "pred_rel": "押韵",
    "ocr_fixed_from": "念天地之悠悠独伦然而沸下",
-   "cand_last_seen": "2026-12-30 21:56:07"
+   "cand_last_seen": "2026-12-30 22:17:50"
   },
   "晴川历历汉阳树芳草萋萋鹦鹉洲": {
    "text": "晴川历历汉阳树芳草萋萋鹦鹉洲",
@@ -3693,9 +3709,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 22,
+   "cand_seen": 23,
    "first_seen": "2026-12-30 18:05:43",
-   "cand_last_seen": "2026-12-30 21:55:23",
+   "cand_last_seen": "2026-12-30 22:02:12",
    "ocr_alts": [],
    "last_collected": "2026-12-30 19:17:24",
    "reward_raw": "名相粘：灵犀+2出韵：集句消耗提升",
@@ -3760,9 +3776,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:33:27",
-   "cand_last_seen": "2026-12-30 21:34:36"
+   "cand_last_seen": "2026-12-30 22:18:42"
   },
   "挽弓当挽强用箭当用长": {
    "text": "挽弓当挽强用箭当用长",
@@ -3779,9 +3795,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:31",
-   "cand_last_seen": "2026-12-30 21:33:31"
+   "cand_last_seen": "2026-12-30 22:16:02"
   },
   "山河天眼里世界法身中": {
    "text": "山河天眼里世界法身中",
@@ -3798,9 +3814,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:33:31",
-   "cand_last_seen": "2026-12-30 21:33:31"
+   "cand_last_seen": "2026-12-30 22:18:19"
   },
   "众鸟高飞尽孤云独去闲": {
    "text": "众鸟高飞尽孤云独去闲",
@@ -3817,9 +3833,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:31",
-   "cand_last_seen": "2026-12-30 21:33:31",
+   "cand_last_seen": "2026-12-30 22:17:27",
    "ocr_alts": [
     "众乌高飞尽孤云独去闲"
    ],
@@ -3847,9 +3863,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:33:35",
-   "cand_last_seen": "2026-12-30 21:57:19"
+   "cand_last_seen": "2026-12-30 22:16:30"
   },
   "日出气象分始知江湖阔": {
    "text": "日出气象分始知江湖阔",
@@ -3866,9 +3882,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:33:35",
-   "cand_last_seen": "2026-12-30 21:33:35"
+   "cand_last_seen": "2026-12-30 22:17:01"
   },
   "事了拂衣去深藏身与名": {
    "text": "事了拂衣去深藏身与名",
@@ -3885,9 +3901,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:33:40",
-   "cand_last_seen": "2026-12-30 21:36:08"
+   "cand_last_seen": "2026-12-30 22:18:56"
   },
   "少年乐新知衰暮思故友": {
    "text": "少年乐新知衰暮思故友",
@@ -3902,11 +3918,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:40",
-   "cand_last_seen": "2026-12-30 21:33:40"
+   "cand_last_seen": "2026-12-30 22:16:56",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:16:58",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "升堂坐阶新雨足芭蕉叶大栀子肥": {
    "text": "升堂坐阶新雨足芭蕉叶大栀子肥",
@@ -3942,9 +3967,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:41",
-   "cand_last_seen": "2026-12-30 21:33:41",
+   "cand_last_seen": "2026-12-30 22:16:23",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:33:43",
    "reward_raw": "相粘：灵犀+2",
@@ -3970,9 +3995,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:41",
-   "cand_last_seen": "2026-12-30 21:33:41"
+   "cand_last_seen": "2026-12-30 22:18:32"
   },
   "迟日江山丽春风花草香": {
    "text": "迟日江山丽春风花草香",
@@ -3989,9 +4014,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:33:46",
-   "cand_last_seen": "2026-12-30 21:33:46"
+   "cand_last_seen": "2026-12-30 22:19:04"
   },
   "岩扉松径长寂寥惟有幽人自来去": {
    "text": "岩扉松径长寂寥惟有幽人自来去",
@@ -4008,9 +4033,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:46",
-   "cand_last_seen": "2026-12-30 21:33:46"
+   "cand_last_seen": "2026-12-30 22:18:45"
   },
   "九天间阖开宫殿万国衣冠拜冕旅": {
    "text": "九天间阖开宫殿万国衣冠拜冕旅",
@@ -4077,9 +4102,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:33:51",
-   "cand_last_seen": "2026-12-30 21:37:24"
+   "cand_last_seen": "2026-12-30 22:18:20"
   },
   "春心莫共花争发一寸相思一寸灰": {
    "text": "春心莫共花争发一寸相思一寸灰",
@@ -4096,9 +4121,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:33:51",
-   "cand_last_seen": "2026-12-30 21:35:41"
+   "cand_last_seen": "2026-12-30 22:08:21"
   },
   "鸟去鸟来山色里人歌人哭水声中": {
    "text": "鸟去鸟来山色里人歌人哭水声中",
@@ -4145,9 +4170,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:33:52",
-   "cand_last_seen": "2026-12-30 21:55:57"
+   "cand_last_seen": "2026-12-30 22:16:49"
   },
   "红楼隔雨相望冷珠箔飘灯独自归": {
    "text": "红楼隔雨相望冷珠箔飘灯独自归",
@@ -4164,9 +4189,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:33:57",
-   "cand_last_seen": "2026-12-30 21:36:56",
+   "cand_last_seen": "2026-12-30 22:19:08",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:36:58",
    "reward_raw": "不粘：诗意-5",
@@ -4195,9 +4220,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:33:58",
-   "cand_last_seen": "2026-12-30 21:33:58"
+   "cand_last_seen": "2026-12-30 22:18:14"
   },
   "猿愁鱼踊水翻波自古流传是汨罗": {
    "text": "猿愁鱼踊水翻波自古流传是汨罗",
@@ -4212,11 +4237,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:33:58",
-   "cand_last_seen": "2026-12-30 21:36:40"
+   "cand_last_seen": "2026-12-30 22:17:32",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:17:34",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "转韵"
   },
   "欲剪湘中一尺天吴娥莫道吴刀涩": {
    "text": "欲剪湘中一尺天吴娥莫道吴刀涩",
@@ -4233,9 +4267,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:34:02",
-   "cand_last_seen": "2026-12-30 21:55:02"
+   "cand_last_seen": "2026-12-30 22:19:06"
   },
   "芭蕉不展丁香结同向春风各自愁": {
    "text": "芭蕉不展丁香结同向春风各自愁",
@@ -4252,9 +4286,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:03",
-   "cand_last_seen": "2026-12-30 21:57:13"
+   "cand_last_seen": "2026-12-30 22:18:49"
   },
   "月下飞天镜云生结海楼": {
    "text": "月下飞天镜云生结海楼",
@@ -4271,9 +4305,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 3,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:34:03",
-   "cand_last_seen": "2026-12-30 21:57:21"
+   "cand_last_seen": "2026-12-30 22:18:16"
   },
   "当流赤足踏涧石水声激激风吹衣": {
    "text": "当流赤足踏涧石水声激激风吹衣",
@@ -4290,9 +4324,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 3,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:08",
-   "cand_last_seen": "2026-12-30 21:55:58"
+   "cand_last_seen": "2026-12-30 22:09:26"
   },
   "古壁生凝尘羁魂梦中语": {
    "text": "古壁生凝尘羁魂梦中语",
@@ -4309,28 +4343,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:09",
-   "cand_last_seen": "2026-12-30 21:34:09"
-  },
-  "香帷风动花入楼高调鸣筝缓夜愁": {
-   "text": "香帷风动花入楼高调鸣筝缓夜愁",
-   "chu": "香帷风动花入楼",
-   "dui": "高调鸣筝缓夜愁",
-   "last_char": "愁",
-   "rhyme_groups": [
-    7
-   ],
-   "type": 3,
-   "type_src": "pinyin",
-   "effects": {},
-   "category": null,
-   "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
-   "first_seen": "2026-12-30 21:34:09",
-   "cand_last_seen": "2026-12-30 21:34:09"
+   "cand_last_seen": "2026-12-30 22:18:34"
   },
   "牛勒咤咤田确确旱块敲牛蹄趵趵": {
    "text": "牛勒咤咤田确确旱块敲牛蹄趵趵",
@@ -4347,9 +4362,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 7,
    "first_seen": "2026-12-30 21:34:10",
-   "cand_last_seen": "2026-12-30 21:34:10"
+   "cand_last_seen": "2026-12-30 22:17:50"
   },
   "名高身后事生世促如光": {
    "text": "名高身后事生世促如光",
@@ -4366,9 +4381,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:10",
-   "cand_last_seen": "2026-12-30 21:34:10"
+   "cand_last_seen": "2026-12-30 22:17:59"
   },
   "尘世难逢开口笑菊花须插满头归": {
    "text": "尘世难逢开口笑菊花须插满头归",
@@ -4385,9 +4400,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:13",
-   "cand_last_seen": "2026-12-30 21:35:23"
+   "cand_last_seen": "2026-12-30 22:11:41"
   },
   "昨夜风开露井桃未央前殿月轮高": {
    "text": "昨夜风开露井桃未央前殿月轮高",
@@ -4404,9 +4419,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:13",
-   "cand_last_seen": "2026-12-30 21:37:20",
+   "cand_last_seen": "2026-12-30 22:17:01",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:37:22",
    "reward_raw": "相粘：灵犀+2",
@@ -4470,9 +4485,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 3,
+   "cand_seen": 7,
    "first_seen": "2026-12-30 21:34:14",
-   "cand_last_seen": "2026-12-30 21:37:00"
+   "cand_last_seen": "2026-12-30 22:18:36"
   },
   "小时不识月呼作白玉盘": {
    "text": "小时不识月呼作白玉盘",
@@ -4489,9 +4504,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:20",
-   "cand_last_seen": "2026-12-30 21:54:46",
+   "cand_last_seen": "2026-12-30 22:09:04",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:34:21",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -4517,9 +4532,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:20",
-   "cand_last_seen": "2026-12-30 21:34:20"
+   "cand_last_seen": "2026-12-30 22:16:56"
   },
   "山随平野尽江入大荒流": {
    "text": "山随平野尽江入大荒流",
@@ -4555,9 +4570,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 3,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:34:24",
-   "cand_last_seen": "2026-12-30 21:57:12"
+   "cand_last_seen": "2026-12-30 22:18:29"
   },
   "寒雨连江夜入吴平明送客楚山孤": {
    "text": "寒雨连江夜入吴平明送客楚山孤",
@@ -4572,11 +4587,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:24",
-   "cand_last_seen": "2026-12-30 21:35:02"
+   "cand_last_seen": "2026-12-30 22:17:45",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:17:47",
+   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "人生得意须尽欢莫使金樽空对月": {
    "text": "人生得意须尽欢莫使金樽空对月",
@@ -4593,9 +4617,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:25",
-   "cand_last_seen": "2026-12-30 21:56:41"
+   "cand_last_seen": "2026-12-30 22:16:01"
   },
   "斜抱云和深见月朦胧树色隐昭阳": {
    "text": "斜抱云和深见月朦胧树色隐昭阳",
@@ -4610,11 +4634,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 5,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:34:26",
-   "cand_last_seen": "2026-12-30 21:36:46"
+   "cand_last_seen": "2026-12-30 22:11:25",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:28",
+   "reward_raw": "不粘：诗意-5",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵"
   },
   "行到水穷处坐看云起时": {
    "text": "行到水穷处坐看云起时",
@@ -4631,9 +4664,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:26",
-   "cand_last_seen": "2026-12-30 21:34:26"
+   "cand_last_seen": "2026-12-30 22:17:10"
   },
   "千峰随雨暗一径入云斜": {
    "text": "千峰随雨暗一径入云斜",
@@ -4650,9 +4683,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:31",
-   "cand_last_seen": "2026-12-30 21:37:12",
+   "cand_last_seen": "2026-12-30 22:19:19",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:37:14",
    "reward_raw": "不粘：诗意-5 出韵：集句消耗提升",
@@ -4672,15 +4705,27 @@
     14
    ],
    "type": 3,
-   "type_src": "pinyin",
+   "type_src": "observed_mismatch",
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:36",
-   "cand_last_seen": "2026-12-30 21:36:03"
+   "cand_last_seen": "2026-12-30 22:18:50",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:18:52",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
   },
   "蒸沙烁石燃虏云沸浪炎波煎汉月": {
    "text": "蒸沙烁石燃虏云沸浪炎波煎汉月",
@@ -4697,9 +4742,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 3,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:34:40",
-   "cand_last_seen": "2026-12-30 21:56:19"
+   "cand_last_seen": "2026-12-30 22:17:04"
   },
   "归来殒涕掩关卧心之纷乱谁能删": {
    "text": "归来殒涕掩关卧心之纷乱谁能删",
@@ -4716,9 +4761,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:40",
-   "cand_last_seen": "2026-12-30 21:34:40",
+   "cand_last_seen": "2026-12-30 22:17:58",
    "ocr_alts": [
     "归来涕掩关卧心之纷乱谁能删"
    ],
@@ -4776,9 +4821,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:44",
-   "cand_last_seen": "2026-12-30 21:34:44"
+   "cand_last_seen": "2026-12-30 22:10:02"
   },
   "回日楼台非甲帐去时冠剑是丁年": {
    "text": "回日楼台非甲帐去时冠剑是丁年",
@@ -4814,9 +4859,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:49",
-   "cand_last_seen": "2026-12-30 21:34:49"
+   "cand_last_seen": "2026-12-30 22:11:53"
   },
   "女娲炼石补天处石破天惊逗秋雨": {
    "text": "女娲炼石补天处石破天惊逗秋雨",
@@ -4850,11 +4895,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:55",
-   "cand_last_seen": "2026-12-30 21:34:55"
+   "cand_last_seen": "2026-12-30 22:08:52",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:08:53",
+   "reward_raw": " 相粘：灵犀+2 出韵：集句消耗提升",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "出韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "出韵"
   },
   "江流天地外山色有无中": {
    "text": "江流天地外山色有无中",
@@ -4884,15 +4938,27 @@
     11
    ],
    "type": 4,
-   "type_src": "pinyin",
+   "type_src": "observed_mismatch",
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:55",
-   "cand_last_seen": "2026-12-30 21:34:55"
+   "cand_last_seen": "2026-12-30 22:09:53",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:09:55",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
   },
   "胡角引北风蓟门白于水": {
    "text": "胡角引北风蓟门白于水",
@@ -4909,9 +4975,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 2,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:35:00",
-   "cand_last_seen": "2026-12-30 21:36:08",
+   "cand_last_seen": "2026-12-30 22:16:32",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:36:10",
    "reward_raw": "相粘：灵犀+2",
@@ -4940,9 +5006,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:35:00",
-   "cand_last_seen": "2026-12-30 21:37:18"
+   "cand_last_seen": "2026-12-30 22:10:37"
   },
   "正是江南好风景落花时节又逢君": {
    "text": "正是江南好风景落花时节又逢君",
@@ -4987,9 +5053,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:35:06",
-   "cand_last_seen": "2026-12-30 21:35:06"
+   "cand_last_seen": "2026-12-30 22:11:53"
   },
   "枕上片时春梦中行尽江南数千里": {
    "text": "枕上片时春梦中行尽江南数千里",
@@ -5006,9 +5072,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:35:06",
-   "cand_last_seen": "2026-12-30 21:35:22"
+   "cand_last_seen": "2026-12-30 22:19:16"
   },
   "此夜曲中闻折柳何人不起故园情": {
    "text": "此夜曲中闻折柳何人不起故园情",
@@ -5025,9 +5091,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:07",
-   "cand_last_seen": "2026-12-30 21:57:20"
+   "cand_last_seen": "2026-12-30 22:19:09"
   },
   "林卧情每闲独游景常晏": {
    "text": "林卧情每闲独游景常晏",
@@ -5044,9 +5110,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:07",
-   "cand_last_seen": "2026-12-30 21:35:07",
+   "cand_last_seen": "2026-12-30 22:11:52",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:35:09",
    "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
@@ -5072,9 +5138,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 4,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:35:11",
-   "cand_last_seen": "2026-12-30 21:56:25"
+   "cand_last_seen": "2026-12-30 22:16:30"
   },
   "永怀愁不寐松月夜窗虚": {
    "text": "永怀愁不寐松月夜窗虚",
@@ -5091,9 +5157,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:11",
-   "cand_last_seen": "2026-12-30 21:35:11"
+   "cand_last_seen": "2026-12-30 22:18:44"
   },
   "白日放歌须纵酒青春作伴好还乡": {
    "text": "白日放歌须纵酒青春作伴好还乡",
@@ -5110,9 +5176,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:12",
-   "cand_last_seen": "2026-12-30 21:35:12"
+   "cand_last_seen": "2026-12-30 22:08:48"
   },
   "日暮东风怨啼鸟落花犹似坠楼人": {
    "text": "日暮东风怨啼鸟落花犹似坠楼人",
@@ -5129,9 +5195,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:12",
-   "cand_last_seen": "2026-12-30 21:35:12",
+   "cand_last_seen": "2026-12-30 22:18:48",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:35:14",
    "reward_raw": "不粘：诗意-5",
@@ -5155,11 +5221,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:12",
-   "cand_last_seen": "2026-12-30 21:35:25"
+   "cand_last_seen": "2026-12-30 22:11:12",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:14",
+   "reward_raw": "不粘：诗意-5",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵"
   },
   "十五役边地三回讨楼兰": {
    "text": "十五役边地三回讨楼兰",
@@ -5204,9 +5279,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:35:22",
-   "cand_last_seen": "2026-12-30 21:56:55"
+   "cand_last_seen": "2026-12-30 22:19:18"
   },
   "浮云柳絮无根蒂天地阔远随飞扬": {
    "text": "浮云柳絮无根蒂天地阔远随飞扬",
@@ -5223,9 +5298,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:35:22",
-   "cand_last_seen": "2026-12-30 21:56:21"
+   "cand_last_seen": "2026-12-30 22:18:10"
   },
   "空山新雨后天气晚来秋": {
    "text": "空山新雨后天气晚来秋",
@@ -5242,9 +5317,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:35:23",
-   "cand_last_seen": "2026-12-30 21:35:23"
+   "cand_last_seen": "2026-12-30 22:18:55"
   },
   "大漠沙如雪燕山月似钩": {
    "text": "大漠沙如雪燕山月似钩",
@@ -5261,9 +5336,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:23",
-   "cand_last_seen": "2026-12-30 21:35:23"
+   "cand_last_seen": "2026-12-30 22:18:38"
   },
   "种桃道士归何处前度刘郎今又来": {
    "text": "种桃道士归何处前度刘郎今又来",
@@ -5280,9 +5355,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:26",
-   "cand_last_seen": "2026-12-30 21:57:13"
+   "cand_last_seen": "2026-12-30 22:11:30"
   },
   "泉声咽危石日色冷青松": {
    "text": "泉声咽危石日色冷青松",
@@ -5299,9 +5374,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:26",
-   "cand_last_seen": "2026-12-30 21:35:26",
+   "cand_last_seen": "2026-12-30 22:17:09",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:35:28",
    "reward_raw": "不粘：诗意-5",
@@ -5346,9 +5421,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:35:30",
-   "cand_last_seen": "2026-12-30 21:37:05"
+   "cand_last_seen": "2026-12-30 22:16:52"
   },
   "日暮征帆何处泊天涯一望断人肠": {
    "text": "日暮征帆何处泊天涯一望断人肠",
@@ -5384,9 +5459,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:33",
-   "cand_last_seen": "2026-12-30 21:35:33"
+   "cand_last_seen": "2026-12-30 22:18:11"
   },
   "刘郎已恨蓬山远更隔蓬山一万重": {
    "text": "刘郎已恨蓬山远更隔蓬山一万重",
@@ -5403,9 +5478,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:37",
-   "cand_last_seen": "2026-12-30 21:35:37"
+   "cand_last_seen": "2026-12-30 22:18:16"
   },
   "从君翠发芦花色独共南山守中国": {
    "text": "从君翠发芦花色独共南山守中国",
@@ -5422,9 +5497,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:37",
-   "cand_last_seen": "2026-12-30 21:35:37"
+   "cand_last_seen": "2026-12-30 22:17:44"
   },
   "长恨人心不如水等闲平地起波澜": {
    "text": "长恨人心不如水等闲平地起波澜",
@@ -5441,9 +5516,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:35:37",
-   "cand_last_seen": "2026-12-30 21:35:37",
+   "cand_last_seen": "2026-12-30 22:19:15",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:35:39",
    "reward_raw": "相粘：灵犀+2",
@@ -5507,9 +5582,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:47",
-   "cand_last_seen": "2026-12-30 21:35:47"
+   "cand_last_seen": "2026-12-30 22:12:25"
   },
   "昔日戏言身后事今朝都到眼前来": {
    "text": "昔日戏言身后事今朝都到眼前来",
@@ -5526,9 +5601,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:52",
-   "cand_last_seen": "2026-12-30 21:35:52"
+   "cand_last_seen": "2026-12-30 22:18:21"
   },
   "河源怒浊风如刀剪断朔云天更高": {
    "text": "河源怒浊风如刀剪断朔云天更高",
@@ -5545,9 +5620,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:56",
-   "cand_last_seen": "2026-12-30 21:35:56"
+   "cand_last_seen": "2026-12-30 22:19:01"
   },
   "搜奇日有富嗜善心无宁": {
    "text": "搜奇日有富嗜善心无宁",
@@ -5564,9 +5639,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:57",
-   "cand_last_seen": "2026-12-30 21:35:57",
+   "cand_last_seen": "2026-12-30 22:18:11",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:35:59",
    "reward_raw": "不粘：诗意-5",
@@ -5592,9 +5667,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:57",
-   "cand_last_seen": "2026-12-30 21:54:36"
+   "cand_last_seen": "2026-12-30 22:17:11"
   },
   "照日秋云迥浮天渤解宽": {
    "text": "照日秋云迥浮天渤解宽",
@@ -5609,11 +5684,22 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:01",
-   "cand_last_seen": "2026-12-30 21:37:06"
+   "cand_last_seen": "2026-12-30 22:08:30",
+   "ocr_alts": [
+    "照日秋云迥浮天潮解宽"
+   ],
+   "last_collected": "2026-12-30 22:08:32",
+   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "眼界今无染心空安可迷": {
    "text": "眼界今无染心空安可迷",
@@ -5649,9 +5735,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:01",
-   "cand_last_seen": "2026-12-30 21:36:01"
+   "cand_last_seen": "2026-12-30 22:10:53"
   },
   "楚客欲听瑶瑟怨潇湘深夜月明时": {
    "text": "楚客欲听瑶瑟怨潇湘深夜月明时",
@@ -5696,9 +5782,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 3,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:36:07",
-   "cand_last_seen": "2026-12-30 21:55:47",
+   "cand_last_seen": "2026-12-30 22:16:55",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:36:23",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -5724,9 +5810,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:07",
-   "cand_last_seen": "2026-12-30 21:55:48"
+   "cand_last_seen": "2026-12-30 22:16:20"
   },
   "明皇度曲多新态宛转侵淫易沉著": {
    "text": "明皇度曲多新态宛转侵淫易沉著",
@@ -5762,9 +5848,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:14",
-   "cand_last_seen": "2026-12-30 21:36:14"
+   "cand_last_seen": "2026-12-30 22:16:44"
   },
   "致君尧舜上再使风俗淳": {
    "text": "致君尧舜上再使风俗淳",
@@ -5781,9 +5867,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:14",
-   "cand_last_seen": "2026-12-30 21:36:14"
+   "cand_last_seen": "2026-12-30 22:10:28"
   },
   "扇裁月魄羞难掩车走雷声语未通": {
    "text": "扇裁月魄羞难掩车走雷声语未通",
@@ -5836,11 +5922,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:19",
-   "cand_last_seen": "2026-12-30 21:36:19"
+   "cand_last_seen": "2026-12-30 22:09:43",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:09:45",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
   },
   "桐花万里丹山路维凤清于老凤声": {
    "text": "桐花万里丹山路维凤清于老凤声",
@@ -5857,9 +5952,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:19",
-   "cand_last_seen": "2026-12-30 21:36:19"
+   "cand_last_seen": "2026-12-30 22:18:44"
   },
   "唯有相思似春色江南江北送君归": {
    "text": "唯有相思似春色江南江北送君归",
@@ -5876,9 +5971,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:36:21",
-   "cand_last_seen": "2026-12-30 21:36:21"
+   "cand_last_seen": "2026-12-30 22:18:47"
   },
   "楚天长短黄昏雨宋玉无愁亦自愁": {
    "text": "楚天长短黄昏雨宋玉无愁亦自愁",
@@ -5893,11 +5988,22 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:36:29",
-   "cand_last_seen": "2026-12-30 21:54:52"
+   "cand_last_seen": "2026-12-30 22:17:23",
+   "ocr_alts": [
+    "楚天长短黄香雨宋玉无愁亦自愁"
+   ],
+   "last_collected": "2026-12-30 22:17:25",
+   "reward_raw": "押韵：灵犀+7 相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
   },
   "白雪却嫌春色晚故穿庭树作飞花": {
    "text": "白雪却嫌春色晚故穿庭树作飞花",
@@ -5914,9 +6020,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:31",
-   "cand_last_seen": "2026-12-30 21:36:31"
+   "cand_last_seen": "2026-12-30 22:12:02"
   },
   "微云淡河汉疏雨滴梧桐": {
    "text": "微云淡河汉疏雨滴梧桐",
@@ -5933,9 +6039,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:31",
-   "cand_last_seen": "2026-12-30 21:36:31"
+   "cand_last_seen": "2026-12-30 22:18:21"
   },
   "忆君遥在潇湘月愁听清猿梦里长": {
    "text": "忆君遥在潇湘月愁听清猿梦里长",
@@ -5952,9 +6058,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:32",
-   "cand_last_seen": "2026-12-30 21:36:32"
+   "cand_last_seen": "2026-12-30 22:18:10"
   },
   "马汗踏成泥朝驰几万蹄": {
    "text": "马汗踏成泥朝驰几万蹄",
@@ -5971,9 +6077,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:36:32",
-   "cand_last_seen": "2026-12-30 21:54:47"
+   "cand_last_seen": "2026-12-30 22:17:03"
   },
   "情知梦无益非梦见何期": {
    "text": "情知梦无益非梦见何期",
@@ -5990,9 +6096,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:36:33",
-   "cand_last_seen": "2026-12-30 21:36:33"
+   "cand_last_seen": "2026-12-30 22:19:19"
   },
   "东家头白双女儿为解挑纹嫁不得": {
    "text": "东家头白双女儿为解挑纹嫁不得",
@@ -6009,9 +6115,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:33",
-   "cand_last_seen": "2026-12-30 21:55:47"
+   "cand_last_seen": "2026-12-30 22:18:18"
   },
   "何处秋风至萧萧送雁群": {
    "text": "何处秋风至萧萧送雁群",
@@ -6028,9 +6134,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:36:39",
-   "cand_last_seen": "2026-12-30 21:36:51"
+   "cand_last_seen": "2026-12-30 22:16:54"
   },
   "北阀休上书南山归散庐": {
    "text": "北阀休上书南山归散庐",
@@ -6047,9 +6153,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:39",
-   "cand_last_seen": "2026-12-30 21:36:39"
+   "cand_last_seen": "2026-12-30 22:16:30"
   },
   "羲和敲日玻璃声劫灰飞尽古今平": {
    "text": "羲和敲日玻璃声劫灰飞尽古今平",
@@ -6064,11 +6170,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:40",
-   "cand_last_seen": "2026-12-30 21:36:40"
+   "cand_last_seen": "2026-12-30 22:09:04",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:09:06",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
   },
   "看取莲花净方知不染心": {
    "text": "看取莲花净方知不染心",
@@ -6113,9 +6228,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:41",
-   "cand_last_seen": "2026-12-30 21:36:41"
+   "cand_last_seen": "2026-12-30 22:17:11"
   },
   "秦王不可见旦夕成内热": {
    "text": "秦王不可见旦夕成内热",
@@ -6145,15 +6260,27 @@
     14
    ],
    "type": 3,
-   "type_src": "pinyin",
+   "type_src": "observed_mismatch",
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 3,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:36:45",
-   "cand_last_seen": "2026-12-30 21:57:21"
+   "cand_last_seen": "2026-12-30 22:19:10",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:19:12",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
   },
   "东边日出西边雨道是无晴却有晴": {
    "text": "东边日出西边雨道是无晴却有晴",
@@ -6170,9 +6297,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:45",
-   "cand_last_seen": "2026-12-30 21:36:45"
+   "cand_last_seen": "2026-12-30 22:18:43"
   },
   "弱柳千条杏一枝半含春雨半垂丝": {
    "text": "弱柳千条杏一枝半含春雨半垂丝",
@@ -6189,9 +6316,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:52",
-   "cand_last_seen": "2026-12-30 21:36:52",
+   "cand_last_seen": "2026-12-30 22:09:21",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:36:54",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -6217,9 +6344,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:36:52",
-   "cand_last_seen": "2026-12-30 21:36:52"
+   "cand_last_seen": "2026-12-30 22:19:16"
   },
   "桃花一簇开无主可爱深红爱浅红": {
    "text": "桃花一簇开无主可爱深红爱浅红",
@@ -6236,9 +6363,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:36:56",
-   "cand_last_seen": "2026-12-30 21:36:56"
+   "cand_last_seen": "2026-12-30 22:18:23"
   },
   "今夜不知何处宿平沙万里绝人烟": {
    "text": "今夜不知何处宿平沙万里绝人烟",
@@ -6274,9 +6401,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:37:00",
-   "cand_last_seen": "2026-12-30 21:37:00",
+   "cand_last_seen": "2026-12-30 22:18:10",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:37:02",
    "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
@@ -6321,9 +6448,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:37:06",
-   "cand_last_seen": "2026-12-30 21:37:06",
+   "cand_last_seen": "2026-12-30 22:18:25",
    "ocr_alts": [],
    "last_collected": "2026-12-30 21:37:08",
    "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
@@ -6381,15 +6508,27 @@
     7
    ],
    "type": 4,
-   "type_src": "pinyin",
+   "type_src": "observed_mismatch",
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 2,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:37:11",
-   "cand_last_seen": "2026-12-30 21:54:34"
+   "cand_last_seen": "2026-12-30 22:17:17",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:17:19",
+   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
   },
   "可怜夜半虚前席不问苍生问鬼神": {
    "text": "可怜夜半虚前席不问苍生问鬼神",
@@ -6406,9 +6545,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:37:12",
-   "cand_last_seen": "2026-12-30 21:37:12"
+   "cand_last_seen": "2026-12-30 22:16:56"
   },
   "仰攀日月行俯视江海流": {
    "text": "仰攀日月行俯视江海流",
@@ -6425,9 +6564,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:37:12",
-   "cand_last_seen": "2026-12-30 21:37:12"
+   "cand_last_seen": "2026-12-30 22:11:58"
   },
   "我寄愁心与明月随君直到夜郎西": {
    "text": "我寄愁心与明月随君直到夜郎西",
@@ -6444,9 +6583,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:37:17",
-   "cand_last_seen": "2026-12-30 21:55:58"
+   "cand_last_seen": "2026-12-30 22:18:47"
   },
   "客心悬陇路游子倦江干": {
    "text": "客心悬陇路游子倦江干",
@@ -6482,9 +6621,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:37:18",
-   "cand_last_seen": "2026-12-30 21:37:18"
+   "cand_last_seen": "2026-12-30 22:18:11"
   },
   "两岸青山相对出孤帆一片日边来": {
    "text": "两岸青山相对出孤帆一片日边来",
@@ -6520,9 +6659,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:37:19",
-   "cand_last_seen": "2026-12-30 21:37:19"
+   "cand_last_seen": "2026-12-30 22:10:48"
   },
   "凤凰台上风凰游凤去台空江自流": {
    "text": "凤凰台上风凰游凤去台空江自流",
@@ -6558,9 +6697,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:37:26",
-   "cand_last_seen": "2026-12-30 21:37:26"
+   "cand_last_seen": "2026-12-30 22:16:13"
   },
   "松风吹解带山月照弹琴": {
    "text": "松风吹解带山月照弹琴",
@@ -6577,9 +6716,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:37:26",
-   "cand_last_seen": "2026-12-30 21:37:26"
+   "cand_last_seen": "2026-12-30 22:17:10"
   },
   "遥知兄弟登高处遍插茱萸少一人": {
    "text": "遥知兄弟登高处遍插茱萸少一人",
@@ -6596,9 +6735,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:33:58",
-   "cand_last_seen": "2026-12-30 21:33:58",
+   "cand_last_seen": "2026-12-30 22:12:24",
    "ocr_alts": [
     "遥知兄弟登高处遍插茱英少一人",
     "遥知只弟登高处遍插茱英少一人"
@@ -6628,9 +6767,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:31",
-   "cand_last_seen": "2026-12-30 21:34:31",
+   "cand_last_seen": "2026-12-30 22:11:58",
    "ocr_alts": [
     "人生如此自可乐岂必局束为人靴",
     "人生如此自可乐岂必局束为人"
@@ -6660,9 +6799,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:36",
-   "cand_last_seen": "2026-12-30 21:34:36",
+   "cand_last_seen": "2026-12-30 22:18:37",
    "ocr_alts": [
     "纷纷暮雪下辕门风红旗冻不翻"
    ],
@@ -6690,22 +6829,28 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 1,
+   "collected_count": 2,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:34:50",
-   "cand_last_seen": "2026-12-30 21:34:50",
+   "cand_last_seen": "2026-12-30 22:11:37",
    "ocr_alts": [
     "娥应悔偷灵药碧海青天夜夜心"
    ],
-   "last_collected": "2026-12-30 21:34:52",
-   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
-   "observed_rhyme_ok": true,
-   "observed_sticky_ok": true,
-   "actual_rel": "押韵",
-   "pred_rhyme": true,
-   "pred_sticky": true,
-   "pred_rel": "押韵",
-   "ocr_fixed_from": "娥应悔偷灵药碧海青天夜夜心"
+   "last_collected": "2026-12-30 22:11:39",
+   "reward_raw": "不粘：诗意-5 出韵：集句消耗提升",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "出韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵",
+   "ocr_fixed_from": "娥应悔偷灵药碧海青天夜夜心",
+   "calib": {
+    "rel_mismatch": [
+     "转韵",
+     "出韵"
+    ]
+   }
   },
   "两岸猿声啼不住轻舟已过万重山": {
    "text": "两岸猿声啼不住轻舟已过万重山",
@@ -6722,9 +6867,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:56",
-   "cand_last_seen": "2026-12-30 21:34:56",
+   "cand_last_seen": "2026-12-30 22:19:15",
    "ocr_alts": [
     "两岸猿声蹄不住轻舟已过万重山"
    ],
@@ -6753,9 +6898,9 @@
    "poet": "",
    "collected": true,
    "collected_count": 1,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:35:02",
-   "cand_last_seen": "2026-12-30 21:56:32",
+   "cand_last_seen": "2026-12-30 22:17:02",
    "ocr_alts": [
     "探讨意未穷回艇少阳晚"
    ],
@@ -6783,15 +6928,15 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 2,
+   "collected_count": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:35:33",
-   "cand_last_seen": "2026-12-30 21:57:18",
+   "cand_last_seen": "2026-12-30 22:08:56",
    "ocr_alts": [
     "身无彩风双飞翼心有灵犀一点通"
    ],
-   "last_collected": "2026-12-30 21:35:35",
-   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "last_collected": "2026-12-30 22:08:58",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": false,
    "actual_rel": "押韵",
@@ -6814,14 +6959,14 @@
    "category": null,
    "poet": "",
    "collected": true,
-   "collected_count": 1,
-   "cand_seen": 2,
+   "collected_count": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:34:15",
-   "cand_last_seen": "2026-12-30 21:55:06",
+   "cand_last_seen": "2026-12-30 22:10:17",
    "ocr_alts": [
     "破屋数间而已矣忽然高咏涕泗连"
    ],
-   "last_collected": "2026-12-30 21:34:17",
+   "last_collected": "2026-12-30 22:10:19",
    "reward_raw": "押韵：灵犀+7不粘：诗意-5",
    "observed_rhyme_ok": true,
    "observed_sticky_ok": false,
@@ -6867,15 +7012,24 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:35:41",
-   "cand_last_seen": "2026-12-30 21:35:41",
+   "cand_last_seen": "2026-12-30 22:18:02",
    "ocr_alts": [
-    "娉娉袅枭十三余豆豆蔻梢头二月初"
+    "娉娉袅枭十三余豆豆蔻梢头二月初",
+    "娉娉泉泉十三余豆蔻梢头二月初"
    ],
-   "ocr_fixed_from": "娉娉袅枭十三余豆豆蔻梢头二月初"
+   "ocr_fixed_from": "娉娉袅枭十三余豆豆蔻梢头二月初",
+   "last_collected": "2026-12-30 22:18:04",
+   "reward_raw": "不粘：诗意-5",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵"
   },
   "百年老鸮成木魅笑声碧火巢中起": {
    "text": "百年老鸮成木魅笑声碧火巢中起",
@@ -6915,9 +7069,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:34:08",
-   "cand_last_seen": "2026-12-30 21:34:08",
+   "cand_last_seen": "2026-12-30 22:18:48",
    "ocr_alts": [
     "捣麝成尘香不灭抄莲作寸丝难绝"
    ],
@@ -6938,9 +7092,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:54:35",
-   "cand_last_seen": "2026-12-30 21:54:35"
+   "cand_last_seen": "2026-12-30 22:10:53"
   },
   "相望试登高心随雁飞灭": {
    "text": "相望试登高心随雁飞灭",
@@ -6957,9 +7111,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:54:36",
-   "cand_last_seen": "2026-12-30 21:54:36"
+   "cand_last_seen": "2026-12-30 22:09:14"
   },
   "长风破浪会有时直挂云帆济沧海": {
    "text": "长风破浪会有时直挂云帆济沧海",
@@ -6976,9 +7130,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:54:40",
-   "cand_last_seen": "2026-12-30 21:54:40"
+   "cand_last_seen": "2026-12-30 22:08:26"
   },
   "留连戏蝶时时舞自在娇莺恰恰啼": {
    "text": "留连戏蝶时时舞自在娇莺恰恰啼",
@@ -6995,9 +7149,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:54:40",
-   "cand_last_seen": "2026-12-30 21:54:40"
+   "cand_last_seen": "2026-12-30 22:18:33"
   },
   "朝辞白帝彩云间千里江陵一日还": {
    "text": "朝辞白帝彩云间千里江陵一日还",
@@ -7080,9 +7234,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:54:46",
-   "cand_last_seen": "2026-12-30 21:56:46"
+   "cand_last_seen": "2026-12-30 22:15:55"
   },
   "谁家玉笛暗飞声散入春风满洛城": {
    "text": "谁家玉笛暗飞声散入春风满洛城",
@@ -7099,9 +7253,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:54:52",
-   "cand_last_seen": "2026-12-30 21:54:52"
+   "cand_last_seen": "2026-12-30 22:09:48"
   },
   "荆山已去华山来日出潼关四扇开": {
    "text": "荆山已去华山来日出潼关四扇开",
@@ -7118,9 +7272,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:54:56",
-   "cand_last_seen": "2026-12-30 21:54:56"
+   "cand_last_seen": "2026-12-30 22:18:13"
   },
   "野色笼寒雾山光敛暮烟": {
    "text": "野色笼寒雾山光敛暮烟",
@@ -7154,11 +7308,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:54:57",
-   "cand_last_seen": "2026-12-30 21:54:57"
+   "cand_last_seen": "2026-12-30 22:17:27",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:17:29",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
   },
   "瀚海阑干百丈冰愁云惨淡万里凝": {
    "text": "瀚海阑干百丈冰愁云惨淡万里凝",
@@ -7205,9 +7368,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:54:57",
-   "cand_last_seen": "2026-12-30 21:54:57"
+   "cand_last_seen": "2026-12-30 22:09:08"
   },
   "君问穷通理渔歌入浦深": {
    "text": "君问穷通理渔歌入浦深",
@@ -7271,9 +7434,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 3,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:55:10",
-   "cand_last_seen": "2026-12-30 21:57:20"
+   "cand_last_seen": "2026-12-30 22:11:07"
   },
   "鹰风周晚叶蝉露泣秋枝": {
    "text": "鹰风周晚叶蝉露泣秋枝",
@@ -7290,9 +7453,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:55:10",
-   "cand_last_seen": "2026-12-30 21:55:10"
+   "cand_last_seen": "2026-12-30 22:12:17"
   },
   "云想衣裳花想容春风拂槛露华浓": {
    "text": "云想衣裳花想容春风拂槛露华浓",
@@ -7365,9 +7528,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:55:17",
-   "cand_last_seen": "2026-12-30 21:55:17"
+   "cand_last_seen": "2026-12-30 22:17:01"
   },
   "故人具鸡黍邀我至田家": {
    "text": "故人具鸡黍邀我至田家",
@@ -7384,9 +7547,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:55:17",
-   "cand_last_seen": "2026-12-30 21:55:17"
+   "cand_last_seen": "2026-12-30 22:18:40"
   },
   "天寒远山净日暮长河急": {
    "text": "天寒远山净日暮长河急",
@@ -7450,9 +7613,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:55:23",
-   "cand_last_seen": "2026-12-30 21:55:23"
+   "cand_last_seen": "2026-12-30 22:19:04"
   },
   "老兔寒蟾泣天色云楼半开壁斜白": {
    "text": "老兔寒蟾泣天色云楼半开壁斜白",
@@ -7469,9 +7632,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:55:24",
-   "cand_last_seen": "2026-12-30 21:55:24"
+   "cand_last_seen": "2026-12-30 22:18:40"
   },
   "千里涵空照水魂万枝破鼻团香雪": {
    "text": "千里涵空照水魂万枝破鼻团香雪",
@@ -7488,9 +7651,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:55:24",
-   "cand_last_seen": "2026-12-30 21:55:42"
+   "cand_last_seen": "2026-12-30 22:18:44"
   },
   "泛水虽云美劳歌谁复知": {
    "text": "泛水虽云美劳歌谁复知",
@@ -7679,9 +7842,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:55:47",
-   "cand_last_seen": "2026-12-30 21:55:47"
+   "cand_last_seen": "2026-12-30 22:19:14"
   },
   "青海长云暗雪山孤城遥望玉门关": {
    "text": "青海长云暗雪山孤城遥望玉门关",
@@ -7724,11 +7887,20 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:55:48",
-   "cand_last_seen": "2026-12-30 21:55:48"
+   "cand_last_seen": "2026-12-30 22:10:53",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:55",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "此曲只应天上有人间能得几回闻": {
    "text": "此曲只应天上有人间能得几回闻",
@@ -7776,9 +7948,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:55:52",
-   "cand_last_seen": "2026-12-30 21:55:52"
+   "cand_last_seen": "2026-12-30 22:12:19"
   },
   "危楼高百尺手可摘星辰": {
    "text": "危楼高百尺手可摘星辰",
@@ -7823,9 +7995,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:56:02",
-   "cand_last_seen": "2026-12-30 21:56:02"
+   "cand_last_seen": "2026-12-30 22:18:55"
   },
   "烽火城西百尺楼黄昏独坐海风秋": {
    "text": "烽火城西百尺楼黄昏独坐海风秋",
@@ -7840,11 +8012,22 @@
    "effects": {},
    "category": null,
    "poet": "",
-   "collected": false,
-   "collected_count": 0,
-   "cand_seen": 1,
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:56:11",
-   "cand_last_seen": "2026-12-30 21:56:11"
+   "cand_last_seen": "2026-12-30 22:16:35",
+   "ocr_alts": [
+    "烽火城西百尺楼黄香独坐海风秋"
+   ],
+   "last_collected": "2026-12-30 22:16:37",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
   },
   "忽见陌头杨柳色悔教夫婿觅封侯": {
    "text": "忽见陌头杨柳色悔教夫婿觅封侯",
@@ -7861,9 +8044,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:56:15",
-   "cand_last_seen": "2026-12-30 21:56:15"
+   "cand_last_seen": "2026-12-30 22:18:33"
   },
   "关山正飞雪烽火断无烟": {
    "text": "关山正飞雪烽火断无烟",
@@ -7908,9 +8091,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:56:19",
-   "cand_last_seen": "2026-12-30 21:56:19"
+   "cand_last_seen": "2026-12-30 22:18:42"
   },
   "红烛影回仙态近翠鬟光动看人多": {
    "text": "红烛影回仙态近翠鬟光动看人多",
@@ -7927,9 +8110,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:56:21",
-   "cand_last_seen": "2026-12-30 21:57:19"
+   "cand_last_seen": "2026-12-30 22:17:04"
   },
   "我今因病魂颠倒唯梦闲人不梦君": {
    "text": "我今因病魂颠倒唯梦闲人不梦君",
@@ -7974,9 +8157,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:56:30",
-   "cand_last_seen": "2026-12-30 21:56:30"
+   "cand_last_seen": "2026-12-30 22:10:26"
   },
   "宿世谬词客前身应画师": {
    "text": "宿世谬词客前身应画师",
@@ -7993,9 +8176,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:56:30",
-   "cand_last_seen": "2026-12-30 21:56:46"
+   "cand_last_seen": "2026-12-30 22:18:27"
   },
   "狂风落尽深红色绿叶成阴子满枝": {
    "text": "狂风落尽深红色绿叶成阴子满枝",
@@ -8031,9 +8214,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:56:42",
-   "cand_last_seen": "2026-12-30 21:56:42"
+   "cand_last_seen": "2026-12-30 22:18:14"
   },
   "万户千门成野草只缘一曲后庭花": {
    "text": "万户千门成野草只缘一曲后庭花",
@@ -8050,9 +8233,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 2,
+   "cand_seen": 5,
    "first_seen": "2026-12-30 21:56:51",
-   "cand_last_seen": "2026-12-30 21:56:55"
+   "cand_last_seen": "2026-12-30 22:18:00"
   },
   "出师未捷身先死长使英雄泪满襟": {
    "text": "出师未捷身先死长使英雄泪满襟",
@@ -8097,9 +8280,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 4,
    "first_seen": "2026-12-30 21:57:00",
-   "cand_last_seen": "2026-12-30 21:57:00"
+   "cand_last_seen": "2026-12-30 22:12:09"
   },
   "势分三足鼎业复五铢钱": {
    "text": "势分三足鼎业复五铢钱",
@@ -8135,9 +8318,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:57:08",
-   "cand_last_seen": "2026-12-30 21:57:08"
+   "cand_last_seen": "2026-12-30 22:12:00"
   },
   "一骑红尘妃子笑无人知是荔枝来": {
    "text": "一骑红尘妃子笑无人知是荔枝来",
@@ -8154,9 +8337,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 6,
    "first_seen": "2026-12-30 21:57:12",
-   "cand_last_seen": "2026-12-30 21:57:12"
+   "cand_last_seen": "2026-12-30 22:18:40"
   },
   "丁丁海女弄金环雀钗翘揭双翅关": {
    "text": "丁丁海女弄金环雀钗翘揭双翅关",
@@ -8201,9 +8384,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:57:18",
-   "cand_last_seen": "2026-12-30 21:57:18"
+   "cand_last_seen": "2026-12-30 22:16:54"
   },
   "女萝覆石壁溪水幽蒙胧": {
    "text": "女萝覆石壁溪水幽蒙胧",
@@ -8220,9 +8403,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:57:18",
-   "cand_last_seen": "2026-12-30 21:57:18"
+   "cand_last_seen": "2026-12-30 22:19:08"
   },
   "蝉鸣空桑林八月萧关道": {
    "text": "蝉鸣空桑林八月萧关道",
@@ -8239,9 +8422,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 2,
    "first_seen": "2026-12-30 21:57:20",
-   "cand_last_seen": "2026-12-30 21:57:20"
+   "cand_last_seen": "2026-12-30 22:11:37"
   },
   "安得故人生羽翼飞来相伴醉如泥": {
    "text": "安得故人生羽翼飞来相伴醉如泥",
@@ -8258,9 +8441,9 @@
    "poet": "",
    "collected": false,
    "collected_count": 0,
-   "cand_seen": 1,
+   "cand_seen": 3,
    "first_seen": "2026-12-30 21:57:21",
-   "cand_last_seen": "2026-12-30 21:57:21"
+   "cand_last_seen": "2026-12-30 22:18:36"
   },
   "荒戍落黄叶浩然离故关": {
    "text": "荒戍落黄叶浩然离故关",
@@ -8432,6 +8615,2321 @@
     ]
    },
    "ocr_fixed_from": "羌管一声何处曲流莺百最高枝"
+  },
+  "永忆江湖归白发欲回天地入扁舟": {
+   "text": "永忆江湖归白发欲回天地入扁舟",
+   "chu": "永忆江湖归白发",
+   "dui": "欲回天地入扁舟",
+   "last_char": "舟",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:02:12",
+   "cand_last_seen": "2026-12-30 22:18:18"
+  },
+  "法酒调神气清琴入性灵": {
+   "text": "法酒调神气清琴入性灵",
+   "chu": "法酒调神气",
+   "dui": "清琴入性灵",
+   "last_char": "灵",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:02:12",
+   "cand_last_seen": "2026-12-30 22:19:09"
+  },
+  "庭树不知人去尽春来还发旧时花": {
+   "text": "庭树不知人去尽春来还发旧时花",
+   "chu": "庭树不知人去尽",
+   "dui": "春来还发旧时花",
+   "last_char": "花",
+   "rhyme_groups": [
+    1
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 4,
+   "first_seen": "2026-12-30 22:02:14",
+   "cand_last_seen": "2026-12-30 22:17:43"
+  },
+  "半欲天明半未明醉闻花气睡闻莺": {
+   "text": "半欲天明半未明醉闻花气睡闻莺",
+   "chu": "半欲天明半未明",
+   "dui": "醉闻花气睡闻莺",
+   "last_char": "莺",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 5,
+   "first_seen": "2026-12-30 22:08:10",
+   "cand_last_seen": "2026-12-30 22:18:49"
+  },
+  "宿昔朱颜成暮齿须臾白发变垂髻": {
+   "text": "宿昔朱颜成暮齿须臾白发变垂髻",
+   "chu": "宿昔朱颜成暮齿",
+   "dui": "须臾白发变垂髻",
+   "last_char": "髻",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:14",
+   "cand_last_seen": "2026-12-30 22:18:38"
+  },
+  "濯清泉以自洁挽北斗以酌浆": {
+   "text": "濯清泉以自洁挽北斗以酌浆",
+   "chu": "濯清泉以自洁",
+   "dui": "挽北斗以酌浆",
+   "last_char": "浆",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:08:19",
+   "cand_last_seen": "2026-12-30 22:08:19"
+  },
+  "玉颜不及寒鸦色犹带昭阳日影来": {
+   "text": "玉颜不及寒鸦色犹带昭阳日影来",
+   "chu": "玉颜不及寒鸦色",
+   "dui": "犹带昭阳日影来",
+   "last_char": "来",
+   "rhyme_groups": [
+    4
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:21",
+   "cand_last_seen": "2026-12-30 22:09:28"
+  },
+  "万里奉王事一身无所求": {
+   "text": "万里奉王事一身无所求",
+   "chu": "万里奉王事",
+   "dui": "一身无所求",
+   "last_char": "求",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:30",
+   "cand_last_seen": "2026-12-30 22:16:24",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:16:26",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
+  },
+  "星河尽涵泳俯仰迷下上": {
+   "text": "星河尽涵泳俯仰迷下上",
+   "chu": "星河尽涵泳",
+   "dui": "俯仰迷下上",
+   "last_char": "上",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 4,
+   "first_seen": "2026-12-30 22:08:30",
+   "cand_last_seen": "2026-12-30 22:17:52"
+  },
+  "露从今夜白月是故乡明": {
+   "text": "露从今夜白月是故乡明",
+   "chu": "露从今夜白",
+   "dui": "月是故乡明",
+   "last_char": "明",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:34",
+   "cand_last_seen": "2026-12-30 22:09:09",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:09:11",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
+  },
+  "无情有恨何人见露压烟啼千万枝": {
+   "text": "无情有恨何人见露压烟啼千万枝",
+   "chu": "无情有恨何人见",
+   "dui": "露压烟啼千万枝",
+   "last_char": "枝",
+   "rhyme_groups": [
+    13
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 5,
+   "first_seen": "2026-12-30 22:08:35",
+   "cand_last_seen": "2026-12-30 22:16:48"
+  },
+  "荷叶团圆茎削削绿萍面上红衣落": {
+   "text": "荷叶团圆茎削削绿萍面上红衣落",
+   "chu": "荷叶团圆茎削削",
+   "dui": "绿萍面上红衣落",
+   "last_char": "落",
+   "rhyme_groups": [
+    2
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:08:35",
+   "cand_last_seen": "2026-12-30 22:08:35"
+  },
+  "分手脱相赠平生一片心": {
+   "text": "分手脱相赠平生一片心",
+   "chu": "分手脱相赠",
+   "dui": "平生一片心",
+   "last_char": "心",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:39",
+   "cand_last_seen": "2026-12-30 22:10:58",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:00",
+   "reward_raw": "不粘：诗意-5",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵"
+  },
+  "荷风送香气竹露滴清响": {
+   "text": "荷风送香气竹露滴清响",
+   "chu": "荷风送香气",
+   "dui": "竹露滴清响",
+   "last_char": "响",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:39",
+   "cand_last_seen": "2026-12-30 22:12:18"
+  },
+  "菱透浮萍绿锦池夏莺千弄蔷薇": {
+   "text": "菱透浮萍绿锦池夏莺千弄蔷薇",
+   "chu": "菱透浮萍绿锦",
+   "dui": "池夏莺千弄蔷薇",
+   "last_char": "薇",
+   "rhyme_groups": [
+    5
+   ],
+   "type": 1,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:08:42",
+   "cand_last_seen": "2026-12-30 22:08:42"
+  },
+  "明月沈珠浦秋风濯锦川": {
+   "text": "明月沈珠浦秋风濯锦川",
+   "chu": "明月沈珠浦",
+   "dui": "秋风濯锦川",
+   "last_char": "川",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:08:43",
+   "cand_last_seen": "2026-12-30 22:08:43",
+   "ocr_alts": [
+    "明月沈珠浦秋风灌锦川"
+   ],
+   "last_collected": "2026-12-30 22:08:45",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
+  },
+  "月出惊山鸟时鸣春涧中": {
+   "text": "月出惊山鸟时鸣春涧中",
+   "chu": "月出惊山鸟",
+   "dui": "时鸣春涧中",
+   "last_char": "中",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:08:49",
+   "cand_last_seen": "2026-12-30 22:16:50"
+  },
+  "多情却似总无情唯觉樽前笑不成": {
+   "text": "多情却似总无情唯觉樽前笑不成",
+   "chu": "多情却似总无情",
+   "dui": "唯觉樽前笑不成",
+   "last_char": "成",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:08:50",
+   "cand_last_seen": "2026-12-30 22:19:00"
+  },
+  "锦江春色来天地玉垒浮云变古今": {
+   "text": "锦江春色来天地玉垒浮云变古今",
+   "chu": "锦江春色来天地",
+   "dui": "玉垒浮云变古今",
+   "last_char": "今",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:50",
+   "cand_last_seen": "2026-12-30 22:10:42",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:44",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "转韵"
+  },
+  "三顾频烦天下计两朝开济老臣心": {
+   "text": "三顾频烦天下计两朝开济老臣心",
+   "chu": "三顾频烦天下计",
+   "dui": "两朝开济老臣心",
+   "last_char": "心",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:08:52",
+   "cand_last_seen": "2026-12-30 22:08:52"
+  },
+  "湖上残棋人散后岳阳微雨鸟来迟": {
+   "text": "湖上残棋人散后岳阳微雨鸟来迟",
+   "chu": "湖上残棋人散后",
+   "dui": "岳阳微雨鸟来迟",
+   "last_char": "迟",
+   "rhyme_groups": [
+    13
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:08:56",
+   "cand_last_seen": "2026-12-30 22:16:53"
+  },
+  "射人先射马擒贼先擒王": {
+   "text": "射人先射马擒贼先擒王",
+   "chu": "射人先射马",
+   "dui": "擒贼先擒王",
+   "last_char": "王",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:08:56",
+   "cand_last_seen": "2026-12-30 22:08:56"
+  },
+  "赢形暗去春泉长拔势横来野火烧": {
+   "text": "赢形暗去春泉长拔势横来野火烧",
+   "chu": "赢形暗去春泉长",
+   "dui": "拔势横来野火烧",
+   "last_char": "烧",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:09:00",
+   "cand_last_seen": "2026-12-30 22:16:24"
+  },
+  "边月空悲新雪鬓京尘犹染旧朝衣": {
+   "text": "边月空悲新雪鬓京尘犹染旧朝衣",
+   "chu": "边月空悲新雪鬓",
+   "dui": "京尘犹染旧朝衣",
+   "last_char": "衣",
+   "rhyme_groups": [
+    12
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:09:01",
+   "cand_last_seen": "2026-12-30 22:19:05"
+  },
+  "娟娟却月眉新鬓学鸦飞": {
+   "text": "娟娟却月眉新鬓学鸦飞",
+   "chu": "娟娟却月眉",
+   "dui": "新鬓学鸦飞",
+   "last_char": "飞",
+   "rhyme_groups": [
+    5
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:09:08",
+   "cand_last_seen": "2026-12-30 22:18:15"
+  },
+  "孤帆远影碧空尽唯见长江天际流": {
+   "text": "孤帆远影碧空尽唯见长江天际流",
+   "chu": "孤帆远影碧空尽",
+   "dui": "唯见长江天际流",
+   "last_char": "流",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:09:15",
+   "cand_last_seen": "2026-12-30 22:10:47"
+  },
+  "我当二十不得意一心愁谢如枯兰": {
+   "text": "我当二十不得意一心愁谢如枯兰",
+   "chu": "我当二十不得意",
+   "dui": "一心愁谢如枯兰",
+   "last_char": "兰",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:09:15",
+   "cand_last_seen": "2026-12-30 22:16:53"
+  },
+  "草萤有耀终非火荷露虽团岁是珠": {
+   "text": "草萤有耀终非火荷露虽团岁是珠",
+   "chu": "草萤有耀终非火",
+   "dui": "荷露虽团岁是珠",
+   "last_char": "珠",
+   "rhyme_groups": [
+    14
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:09:15",
+   "cand_last_seen": "2026-12-30 22:09:15"
+  },
+  "石麟埋没藏春草铜雀荒凉对暮云": {
+   "text": "石麟埋没藏春草铜雀荒凉对暮云",
+   "chu": "石麟埋没藏春草",
+   "dui": "铜雀荒凉对暮云",
+   "last_char": "云",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:09:17",
+   "cand_last_seen": "2026-12-30 22:09:17",
+   "ocr_alts": [
+    "石麟理没藏春草铜雀荒凉对暮云"
+   ],
+   "last_collected": "2026-12-30 22:09:19",
+   "reward_raw": "不粘：诗意-5 出韵：集句消耗提升",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "出韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "出韵"
+  },
+  "感时花溅泪恨别鸟惊心": {
+   "text": "感时花溅泪恨别鸟惊心",
+   "chu": "感时花溅泪",
+   "dui": "恨别鸟惊心",
+   "last_char": "心",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 4,
+   "type_src": "observed_mismatch",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:09:21",
+   "cand_last_seen": "2026-12-30 22:09:21",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:09:23",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
+  },
+  "吴苑晓苍苍宫衣水溅黄": {
+   "text": "吴苑晓苍苍宫衣水溅黄",
+   "chu": "吴苑晓苍苍",
+   "dui": "宫衣水溅黄",
+   "last_char": "黄",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:09:26",
+   "cand_last_seen": "2026-12-30 22:17:10"
+  },
+  "窗含西岭千秋雪门泊东吴万里船": {
+   "text": "窗含西岭千秋雪门泊东吴万里船",
+   "chu": "窗含西岭千秋雪",
+   "dui": "门泊东吴万里船",
+   "last_char": "船",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:09:27",
+   "cand_last_seen": "2026-12-30 22:12:11"
+  },
+  "蒲海晓霜凝马尾葱山夜雪扑旌竿": {
+   "text": "蒲海晓霜凝马尾葱山夜雪扑旌竿",
+   "chu": "蒲海晓霜凝马尾",
+   "dui": "葱山夜雪扑旌竿",
+   "last_char": "竿",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:09:27",
+   "cand_last_seen": "2026-12-30 22:18:56"
+  },
+  "芙蓉不及美人妆水殿风来珠翠香": {
+   "text": "芙蓉不及美人妆水殿风来珠翠香",
+   "chu": "芙蓉不及美人妆",
+   "dui": "水殿风来珠翠香",
+   "last_char": "香",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:09:34",
+   "cand_last_seen": "2026-12-30 22:10:22",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:23",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "转韵"
+  },
+  "幽怀不能写行此春江浔": {
+   "text": "幽怀不能写行此春江浔",
+   "chu": "幽怀不能写",
+   "dui": "行此春江浔",
+   "last_char": "浔",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:09:39",
+   "cand_last_seen": "2026-12-30 22:09:39",
+   "ocr_alts": [
+    "出怀不能写行此春江浔"
+   ],
+   "last_collected": "2026-12-30 22:09:41",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
+  },
+  "山中一夜雨树秒百重泉": {
+   "text": "山中一夜雨树秒百重泉",
+   "chu": "山中一夜雨",
+   "dui": "树秒百重泉",
+   "last_char": "泉",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:10:02",
+   "cand_last_seen": "2026-12-30 22:10:02",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:04",
+   "reward_raw": "不粘：诗意-5",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵"
+  },
+  "峨眉山月半轮秋影入平美江水流": {
+   "text": "峨眉山月半轮秋影入平美江水流",
+   "chu": "峨眉山月半轮秋",
+   "dui": "影入平美江水流",
+   "last_char": "流",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 4,
+   "first_seen": "2026-12-30 22:10:07",
+   "cand_last_seen": "2026-12-30 22:18:48"
+  },
+  "故人故情怀故宴相望相思不相见": {
+   "text": "故人故情怀故宴相望相思不相见",
+   "chu": "故人故情怀故宴",
+   "dui": "相望相思不相见",
+   "last_char": "见",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:10:09",
+   "cand_last_seen": "2026-12-30 22:10:09",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:10",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
+  },
+  "疲马卧长坂夕阳下通津": {
+   "text": "疲马卧长坂夕阳下通津",
+   "chu": "疲马卧长坂",
+   "dui": "夕阳下通津",
+   "last_char": "津",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:10:22",
+   "cand_last_seen": "2026-12-30 22:16:42"
+  },
+  "鱼床侵岸水鸟路入山烟": {
+   "text": "鱼床侵岸水鸟路入山烟",
+   "chu": "鱼床侵岸水",
+   "dui": "鸟路入山烟",
+   "last_char": "烟",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:10:28",
+   "cand_last_seen": "2026-12-30 22:10:28",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:30",
+   "reward_raw": "不粘：诗意-5",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": false,
+   "pred_rel": "转韵"
+  },
+  "白头搔更短浑欲不胜簪": {
+   "text": "白头搔更短浑欲不胜簪",
+   "chu": "白头搔更短",
+   "dui": "浑欲不胜簪",
+   "last_char": "簪",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:10:33",
+   "cand_last_seen": "2026-12-30 22:10:33",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:35",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
+  },
+  "天门中断楚江开碧水东流至此回": {
+   "text": "天门中断楚江开碧水东流至此回",
+   "chu": "天门中断楚江开",
+   "dui": "碧水东流至此回",
+   "last_char": "回",
+   "rhyme_groups": [
+    5
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:10:37",
+   "cand_last_seen": "2026-12-30 22:18:57"
+  },
+  "春去花还在人来鸟不惊": {
+   "text": "春去花还在人来鸟不惊",
+   "chu": "春去花还在",
+   "dui": "人来鸟不惊",
+   "last_char": "惊",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:10:48",
+   "cand_last_seen": "2026-12-30 22:10:48",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:10:50",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "转韵"
+  },
+  "荡胸生曾云决毗入归鸟": {
+   "text": "荡胸生曾云决毗入归鸟",
+   "chu": "荡胸生曾云",
+   "dui": "决毗入归鸟",
+   "last_char": "鸟",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:10:57",
+   "cand_last_seen": "2026-12-30 22:19:16"
+  },
+  "玉玺不缘归日角锦帆应是到天涯": {
+   "text": "玉玺不缘归日角锦帆应是到天涯",
+   "chu": "玉玺不缘归日角",
+   "dui": "锦帆应是到天涯",
+   "last_char": "涯",
+   "rhyme_groups": [
+    1
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:10:57",
+   "cand_last_seen": "2026-12-30 22:18:41"
+  },
+  "白云回望合青霭入看无": {
+   "text": "白云回望合青霭入看无",
+   "chu": "白云回望合",
+   "dui": "青霭入看无",
+   "last_char": "无",
+   "rhyme_groups": [
+    14
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:11:03",
+   "cand_last_seen": "2026-12-30 22:17:27"
+  },
+  "洞庭秋月生湖心层波万顷如熔金": {
+   "text": "洞庭秋月生湖心层波万顷如熔金",
+   "chu": "洞庭秋月生湖心",
+   "dui": "层波万顷如熔金",
+   "last_char": "金",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 4,
+   "type_src": "observed_mismatch",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:07",
+   "cand_last_seen": "2026-12-30 22:11:07",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:09",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
+  },
+  "远看山有色近听水无声": {
+   "text": "远看山有色近听水无声",
+   "chu": "远看山有色",
+   "dui": "近听水无声",
+   "last_char": "声",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:16",
+   "cand_last_seen": "2026-12-30 22:11:16",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:19",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
+  },
+  "天意怜幽草人间重晚晴": {
+   "text": "天意怜幽草人间重晚晴",
+   "chu": "天意怜幽草",
+   "dui": "人间重晚晴",
+   "last_char": "晴",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:21",
+   "cand_last_seen": "2026-12-30 22:11:21",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:23",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵"
+  },
+  "泽兰侵小径河柳覆长渠": {
+   "text": "泽兰侵小径河柳覆长渠",
+   "chu": "泽兰侵小径",
+   "dui": "河柳覆长渠",
+   "last_char": "渠",
+   "rhyme_groups": [
+    12
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:25",
+   "cand_last_seen": "2026-12-30 22:11:25"
+  },
+  "吴楚东南圻韩乾坤日夜浮": {
+   "text": "吴楚东南圻韩乾坤日夜浮",
+   "chu": "吴楚东南圻",
+   "dui": "韩乾坤日夜浮",
+   "last_char": "浮",
+   "rhyme_groups": [
+    14
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:37",
+   "cand_last_seen": "2026-12-30 22:11:37"
+  },
+  "零落栖迟一杯酒主人奉觞客长寿": {
+   "text": "零落栖迟一杯酒主人奉觞客长寿",
+   "chu": "零落栖迟一杯酒",
+   "dui": "主人奉觞客长寿",
+   "last_char": "寿",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:11:41",
+   "cand_last_seen": "2026-12-30 22:18:38"
+  },
+  "冰筆银床梦不成碧天如水夜云轻": {
+   "text": "冰筆银床梦不成碧天如水夜云轻",
+   "chu": "冰筆银床梦不成",
+   "dui": "碧天如水夜云轻",
+   "last_char": "轻",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:45",
+   "cand_last_seen": "2026-12-30 22:11:45",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:47",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "转韵"
+  },
+  "请君暂上凌烟阁若个书生万户侯": {
+   "text": "请君暂上凌烟阁若个书生万户侯",
+   "chu": "请君暂上凌烟阁",
+   "dui": "若个书生万户侯",
+   "last_char": "侯",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:11:51",
+   "cand_last_seen": "2026-12-30 22:16:06",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:16:08",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
+  },
+  "仗剑行千里微躯敢一言": {
+   "text": "仗剑行千里微躯敢一言",
+   "chu": "仗剑行千里",
+   "dui": "微躯敢一言",
+   "last_char": "言",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:52",
+   "cand_last_seen": "2026-12-30 22:11:52"
+  },
+  "琵琶起舞换新声总是关山旧别情": {
+   "text": "琵琶起舞换新声总是关山旧别情",
+   "chu": "琵琶起舞换新声",
+   "dui": "总是关山旧别情",
+   "last_char": "情",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:11:53",
+   "cand_last_seen": "2026-12-30 22:11:53",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:11:55",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
+  },
+  "江作青罗带山如碧玉簪": {
+   "text": "江作青罗带山如碧玉簪",
+   "chu": "江作青罗带",
+   "dui": "山如碧玉簪",
+   "last_char": "簪",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:12:08",
+   "cand_last_seen": "2026-12-30 22:19:06"
+  },
+  "沉舟侧畔千帆过病树前头万木春": {
+   "text": "沉舟侧畔千帆过病树前头万木春",
+   "chu": "沉舟侧畔千帆过",
+   "dui": "病树前头万木春",
+   "last_char": "春",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:12:08",
+   "cand_last_seen": "2026-12-30 22:18:13"
+  },
+  "江海相逢客恨多秋风叶下洞庭波": {
+   "text": "江海相逢客恨多秋风叶下洞庭波",
+   "chu": "江海相逢客恨多",
+   "dui": "秋风叶下洞庭波",
+   "last_char": "波",
+   "rhyme_groups": [
+    2
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:12:09",
+   "cand_last_seen": "2026-12-30 22:18:45"
+  },
+  "金井梧桐秋叶黄珠帘不卷夜来霜": {
+   "text": "金井梧桐秋叶黄珠帘不卷夜来霜",
+   "chu": "金井梧桐秋叶黄",
+   "dui": "珠帘不卷夜来霜",
+   "last_char": "霜",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:12:18",
+   "cand_last_seen": "2026-12-30 22:16:44"
+  },
+  "废书缘惜眼多炙为随年": {
+   "text": "废书缘惜眼多炙为随年",
+   "chu": "废书缘惜眼",
+   "dui": "多炙为随年",
+   "last_char": "年",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 4,
+   "first_seen": "2026-12-30 22:12:19",
+   "cand_last_seen": "2026-12-30 22:19:18"
+  },
+  "月午树无影一山唯白晓": {
+   "text": "月午树无影一山唯白晓",
+   "chu": "月午树无影",
+   "dui": "一山唯白晓",
+   "last_char": "晓",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:12:24",
+   "cand_last_seen": "2026-12-30 22:12:24"
+  },
+  "李杜文章在光焰万丈长": {
+   "text": "李杜文章在光焰万丈长",
+   "chu": "李杜文章在",
+   "dui": "光焰万丈长",
+   "last_char": "长",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 1,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:12:28",
+   "cand_last_seen": "2026-12-30 22:19:06"
+  },
+  "李谟压笛傍宫墙偷得新翻数般曲": {
+   "text": "李谟压笛傍宫墙偷得新翻数般曲",
+   "chu": "李谟压笛傍宫墙",
+   "dui": "偷得新翻数般曲",
+   "last_char": "曲",
+   "rhyme_groups": [
+    12
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:12:28",
+   "cand_last_seen": "2026-12-30 22:15:56"
+  },
+  "昨夜星辰昨夜风画楼西畔桂堂东": {
+   "text": "昨夜星辰昨夜风画楼西畔桂堂东",
+   "chu": "昨夜星辰昨夜风",
+   "dui": "画楼西畔桂堂东",
+   "last_char": "东",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:15:55",
+   "cand_last_seen": "2026-12-30 22:18:00"
+  },
+  "当路谁相假知音世所稀": {
+   "text": "当路谁相假知音世所稀",
+   "chu": "当路谁相假",
+   "dui": "知音世所稀",
+   "last_char": "稀",
+   "rhyme_groups": [
+    12
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:16:01",
+   "cand_last_seen": "2026-12-30 22:16:01"
+  },
+  "船一掉百分空十岁青春不负公": {
+   "text": "船一掉百分空十岁青春不负公",
+   "chu": "船一掉百分空",
+   "dui": "十岁青春不负公",
+   "last_char": "公",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:16:01",
+   "cand_last_seen": "2026-12-30 22:16:01"
+  },
+  "映阶碧草自春色隔叶黄鹂空好音": {
+   "text": "映阶碧草自春色隔叶黄鹂空好音",
+   "chu": "映阶碧草自春色",
+   "dui": "隔叶黄鹂空好音",
+   "last_char": "音",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:16:06",
+   "cand_last_seen": "2026-12-30 22:18:57"
+  },
+  "况属高风晚山山黄叶飞": {
+   "text": "况属高风晚山山黄叶飞",
+   "chu": "况属高风晚",
+   "dui": "山山黄叶飞",
+   "last_char": "飞",
+   "rhyme_groups": [
+    5
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:16:22",
+   "cand_last_seen": "2026-12-30 22:18:30"
+  },
+  "造化钟神秀阴阳割昏晓": {
+   "text": "造化钟神秀阴阳割昏晓",
+   "chu": "造化钟神秀",
+   "dui": "阴阳割昏晓",
+   "last_char": "晓",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:16:28",
+   "cand_last_seen": "2026-12-30 22:17:44"
+  },
+  "马思边草拳毛动雕青云睡眼开": {
+   "text": "马思边草拳毛动雕青云睡眼开",
+   "chu": "马思边草拳毛",
+   "dui": "动雕青云睡眼开",
+   "last_char": "开",
+   "rhyme_groups": [
+    4
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:16:31",
+   "cand_last_seen": "2026-12-30 22:16:31"
+  },
+  "秋在水清山暮蝉洛阳树色鸣皋烟": {
+   "text": "秋在水清山暮蝉洛阳树色鸣皋烟",
+   "chu": "秋在水清山暮蝉",
+   "dui": "洛阳树色鸣皋烟",
+   "last_char": "烟",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:16:31",
+   "cand_last_seen": "2026-12-30 22:16:31"
+  },
+  "欲取鸣琴弹恨无知音赏": {
+   "text": "欲取鸣琴弹恨无知音赏",
+   "chu": "欲取鸣琴弹",
+   "dui": "恨无知音赏",
+   "last_char": "赏",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:16:39",
+   "cand_last_seen": "2026-12-30 22:16:49"
+  },
+  "历览前贤国与家成由勤俭破由奢": {
+   "text": "历览前贤国与家成由勤俭破由奢",
+   "chu": "历览前贤国与家",
+   "dui": "成由勤俭破由奢",
+   "last_char": "奢",
+   "rhyme_groups": [
+    2
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:16:41",
+   "cand_last_seen": "2026-12-30 22:18:41"
+  },
+  "去来固无迹动息如有情": {
+   "text": "去来固无迹动息如有情",
+   "chu": "去来固无迹",
+   "dui": "动息如有情",
+   "last_char": "情",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:16:42",
+   "cand_last_seen": "2026-12-30 22:16:42"
+  },
+  "垂死病中惊坐起暗风吹雨入寒窗": {
+   "text": "垂死病中惊坐起暗风吹雨入寒窗",
+   "chu": "垂死病中惊坐起",
+   "dui": "暗风吹雨入寒窗",
+   "last_char": "窗",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:16:53",
+   "cand_last_seen": "2026-12-30 22:18:56"
+  },
+  "世界微尘里吾宁爱与僧": {
+   "text": "世界微尘里吾宁爱与僧",
+   "chu": "世界微尘里",
+   "dui": "吾宁爱与僧",
+   "last_char": "僧",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:16:54",
+   "cand_last_seen": "2026-12-30 22:16:54"
+  },
+  "银烛秋光冷画屏轻罗小扇扑流萤": {
+   "text": "银烛秋光冷画屏轻罗小扇扑流萤",
+   "chu": "银烛秋光冷画屏",
+   "dui": "轻罗小扇扑流萤",
+   "last_char": "萤",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:16:55",
+   "cand_last_seen": "2026-12-30 22:18:36"
+  },
+  "行到荆门上三峡莫将孤月对猿愁": {
+   "text": "行到荆门上三峡莫将孤月对猿愁",
+   "chu": "行到荆门上三峡",
+   "dui": "莫将孤月对猿愁",
+   "last_char": "愁",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:17:12",
+   "cand_last_seen": "2026-12-30 22:17:12",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:17:14",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵"
+  },
+  "山长不见秋城色日暮莱空水云": {
+   "text": "山长不见秋城色日暮莱空水云",
+   "chu": "山长不见秋城",
+   "dui": "色日暮莱空水云",
+   "last_char": "云",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 1,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:17:17",
+   "cand_last_seen": "2026-12-30 22:17:52"
+  },
+  "脚著谢公履身登青云梯": {
+   "text": "脚著谢公履身登青云梯",
+   "chu": "脚著谢公履",
+   "dui": "身登青云梯",
+   "last_char": "梯",
+   "rhyme_groups": [
+    12
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:17:21",
+   "cand_last_seen": "2026-12-30 22:17:21"
+  },
+  "远信入门先有泪妻惊女哭问何如": {
+   "text": "远信入门先有泪妻惊女哭问何如",
+   "chu": "远信入门先有泪",
+   "dui": "妻惊女哭问何如",
+   "last_char": "如",
+   "rhyme_groups": [
+    14
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:17:36",
+   "cand_last_seen": "2026-12-30 22:17:36",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:17:38",
+   "reward_raw": "相粘：灵犀+2",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": true,
+   "actual_rel": "转韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "转韵"
+  },
+  "远书归梦两悠悠只有空床敌素秋": {
+   "text": "远书归梦两悠悠只有空床敌素秋",
+   "chu": "远书归梦两悠悠",
+   "dui": "只有空床敌素秋",
+   "last_char": "秋",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:17:41",
+   "cand_last_seen": "2026-12-30 22:17:41"
+  },
+  "闻说梅花早何如北地春": {
+   "text": "闻说梅花早何如北地春",
+   "chu": "闻说梅花早",
+   "dui": "何如北地春",
+   "last_char": "春",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:17:51",
+   "cand_last_seen": "2026-12-30 22:17:51"
+  },
+  "不敢高声语恐惊天上人": {
+   "text": "不敢高声语恐惊天上人",
+   "chu": "不敢高声语",
+   "dui": "恐惊天上人",
+   "last_char": "人",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:17:52",
+   "cand_last_seen": "2026-12-30 22:18:02"
+  },
+  "夜久语声绝如闻泣幽咽": {
+   "text": "夜久语声绝如闻泣幽咽",
+   "chu": "夜久语声绝",
+   "dui": "如闻泣幽咽",
+   "last_char": "咽",
+   "rhyme_groups": [
+    3
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:13",
+   "cand_last_seen": "2026-12-30 22:18:13"
+  },
+  "浑炙犁牛烹野驼交河美酒归回罗": {
+   "text": "浑炙犁牛烹野驼交河美酒归回罗",
+   "chu": "浑炙犁牛烹野驼",
+   "dui": "交河美酒归回罗",
+   "last_char": "罗",
+   "rhyme_groups": [
+    2
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:15",
+   "cand_last_seen": "2026-12-30 22:18:15"
+  },
+  "堰绝滩声隐风交树影深": {
+   "text": "堰绝滩声隐风交树影深",
+   "chu": "堰绝滩声隐",
+   "dui": "风交树影深",
+   "last_char": "深",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:15",
+   "cand_last_seen": "2026-12-30 22:18:15"
+  },
+  "一小敷山下梦水如环佩月如襟": {
+   "text": "一小敷山下梦水如环佩月如襟",
+   "chu": "一小敷山下梦",
+   "dui": "水如环佩月如襟",
+   "last_char": "襟",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:18",
+   "cand_last_seen": "2026-12-30 22:18:18"
+  },
+  "庭树巢鹦鹉园花隐麝香": {
+   "text": "庭树巢鹦鹉园花隐麝香",
+   "chu": "庭树巢鹦鹉",
+   "dui": "园花隐麝香",
+   "last_char": "香",
+   "rhyme_groups": [
+    10
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:20",
+   "cand_last_seen": "2026-12-30 22:18:20"
+  },
+  "二十四桥明月夜玉人何处教吹萧": {
+   "text": "二十四桥明月夜玉人何处教吹萧",
+   "chu": "二十四桥明月夜",
+   "dui": "玉人何处教吹萧",
+   "last_char": "萧",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:18:26",
+   "cand_last_seen": "2026-12-30 22:19:02"
+  },
+  "岱宗夫如何齐鲁青未了": {
+   "text": "岱宗夫如何齐鲁青未了",
+   "chu": "岱宗夫如何",
+   "dui": "齐鲁青未了",
+   "last_char": "了",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:26",
+   "cand_last_seen": "2026-12-30 22:18:26"
+  },
+  "故园东望路漫漫双袖龙钟泪不干": {
+   "text": "故园东望路漫漫双袖龙钟泪不干",
+   "chu": "故园东望路漫漫",
+   "dui": "双袖龙钟泪不干",
+   "last_char": "干",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:18:31",
+   "cand_last_seen": "2026-12-30 22:19:21"
+  },
+  "青苔寺里无马迹绿水桥边多酒楼": {
+   "text": "青苔寺里无马迹绿水桥边多酒楼",
+   "chu": "青苔寺里无马迹",
+   "dui": "绿水桥边多酒楼",
+   "last_char": "楼",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:33",
+   "cand_last_seen": "2026-12-30 22:18:33"
+  },
+  "将军欲以巧伏人盘马弯弓惜不发": {
+   "text": "将军欲以巧伏人盘马弯弓惜不发",
+   "chu": "将军欲以巧伏人",
+   "dui": "盘马弯弓惜不发",
+   "last_char": "发",
+   "rhyme_groups": [
+    1
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:18:34",
+   "cand_last_seen": "2026-12-30 22:19:02"
+  },
+  "晓看红湿处花重锦官城": {
+   "text": "晓看红湿处花重锦官城",
+   "chu": "晓看红湿处",
+   "dui": "花重锦官城",
+   "last_char": "城",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 1,
+   "type_src": "observed_mismatch",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:18:41",
+   "cand_last_seen": "2026-12-30 22:19:23",
+   "ocr_alts": [],
+   "last_collected": "2026-12-30 22:19:25",
+   "reward_raw": "不粘：诗意-5 出韵：集句消耗提升",
+   "observed_rhyme_ok": false,
+   "observed_sticky_ok": false,
+   "actual_rel": "出韵",
+   "pred_rhyme": false,
+   "pred_sticky": true,
+   "pred_rel": "出韵",
+   "calib": {
+    "sticky_mismatch": true
+   }
+  },
+  "都护行营太白西角声一动胡天晓": {
+   "text": "都护行营太白西角声一动胡天晓",
+   "chu": "都护行营太白西",
+   "dui": "角声一动胡天晓",
+   "last_char": "晓",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:49",
+   "cand_last_seen": "2026-12-30 22:18:49"
+  },
+  "顾我无衣搜画簧泥他沽酒拔金钗": {
+   "text": "顾我无衣搜画簧泥他沽酒拔金钗",
+   "chu": "顾我无衣搜画簧",
+   "dui": "泥他沽酒拔金钗",
+   "last_char": "钗",
+   "rhyme_groups": [
+    4
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:57",
+   "cand_last_seen": "2026-12-30 22:18:57"
+  },
+  "一生大笑能几回斗酒相逢须醉倒": {
+   "text": "一生大笑能几回斗酒相逢须醉倒",
+   "chu": "一生大笑能几回",
+   "dui": "斗酒相逢须醉倒",
+   "last_char": "倒",
+   "rhyme_groups": [
+    6
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:18:58",
+   "cand_last_seen": "2026-12-30 22:18:58"
+  },
+  "纵横谬泰刊落力渥泽终惭汪洋津": {
+   "text": "纵横谬泰刊落力渥泽终惭汪洋津",
+   "chu": "纵横谬泰刊落力",
+   "dui": "渥泽终惭汪洋津",
+   "last_char": "津",
+   "rhyme_groups": [
+    9
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:18:58",
+   "cand_last_seen": "2026-12-30 22:19:15"
+  },
+  "桂密岩花白梨疏林叶红": {
+   "text": "桂密岩花白梨疏林叶红",
+   "chu": "桂密岩花白",
+   "dui": "梨疏林叶红",
+   "last_char": "红",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:19:00",
+   "cand_last_seen": "2026-12-30 22:19:00"
+  },
+  "庄生晓梦迷蝴蝶望帝春心托杜鹃": {
+   "text": "庄生晓梦迷蝴蝶望帝春心托杜鹃",
+   "chu": "庄生晓梦迷蝴蝶",
+   "dui": "望帝春心托杜鹃",
+   "last_char": "鹃",
+   "rhyme_groups": [
+    8
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:19:02",
+   "cand_last_seen": "2026-12-30 22:19:02"
+  },
+  "山水寻吴越风尘厌洛京": {
+   "text": "山水寻吴越风尘厌洛京",
+   "chu": "山水寻吴越",
+   "dui": "风尘厌洛京",
+   "last_char": "京",
+   "rhyme_groups": [
+    11
+   ],
+   "type": 2,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:19:18",
+   "cand_last_seen": "2026-12-30 22:19:18"
+  },
+  "星垂平野阔月涌大江流": {
+   "text": "星垂平野阔月涌大江流",
+   "chu": "星垂平野阔",
+   "dui": "月涌大江流",
+   "last_char": "流",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:19:23",
+   "cand_last_seen": "2026-12-30 22:19:23"
+  },
+  "君歌且休听我歌我歌今与君殊科": {
+   "text": "君歌且休听我歌我歌今与君殊科",
+   "chu": "君歌且休听我歌",
+   "dui": "我歌今与君殊科",
+   "last_char": "科",
+   "rhyme_groups": [
+    2
+   ],
+   "type": 4,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": false,
+   "collected_count": 0,
+   "cand_seen": 1,
+   "first_seen": "2026-12-30 22:19:23",
+   "cand_last_seen": "2026-12-30 22:19:23"
+  },
+  "九族分离作楚囚深溪寂寞弦苦幽": {
+   "text": "九族分离作楚囚深溪寂寞弦苦幽",
+   "chu": "九族分离作楚囚",
+   "dui": "深溪寂寞弦苦幽",
+   "last_char": "幽",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 4,
+   "type_src": "observed_mismatch",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 2,
+   "first_seen": "2026-12-30 22:10:13",
+   "cand_last_seen": "2026-12-30 22:16:02",
+   "ocr_alts": [
+    "九族分离作楚闪深溪寂寞弦苦幽",
+    "九族分离作楚因深溪寂寞弦苦幽"
+   ],
+   "last_collected": "2026-12-30 22:16:04",
+   "reward_raw": "押韵：灵犀+7 不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "calib": {
+    "sticky_mismatch": true
+   },
+   "ocr_fixed_from": "九族分离作楚因深溪寂寞弦苦幽"
+  },
+  "香帏风动花入楼高调鸣筝缓夜愁": {
+   "text": "香帏风动花入楼高调鸣筝缓夜愁",
+   "chu": "香帏风动花入楼",
+   "dui": "高调鸣筝缓夜愁",
+   "last_char": "愁",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 4,
+   "first_seen": "2026-12-30 21:34:09",
+   "cand_last_seen": "2026-12-30 22:16:44",
+   "ocr_alts": [
+    "香帷风动花入楼高调鸣筝缓夜愁"
+   ],
+   "last_collected": "2026-12-30 22:16:46",
+   "reward_raw": "押韵：灵犀+7相粘：灵犀+2",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": true,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": true,
+   "pred_rel": "押韵",
+   "ocr_fixed_from": "香帷风动花入楼高调鸣筝缓夜愁"
+  },
+  "为人性僻耽佳句语不惊人死不休": {
+   "text": "为人性僻耽佳句语不惊人死不休",
+   "chu": "为人性僻耽佳句",
+   "dui": "语不惊人死不休",
+   "last_char": "休",
+   "rhyme_groups": [
+    7
+   ],
+   "type": 3,
+   "type_src": "pinyin",
+   "effects": {},
+   "category": null,
+   "poet": "",
+   "collected": true,
+   "collected_count": 1,
+   "cand_seen": 3,
+   "first_seen": "2026-12-30 22:08:10",
+   "cand_last_seen": "2026-12-30 22:17:04",
+   "ocr_alts": [
+    "为人性僻耽佳句语不惊人死不休",
+    "为人性解耽佳句语不惊人死不休"
+   ],
+   "last_collected": "2026-12-30 22:17:06",
+   "reward_raw": "押韵：灵犀+7不粘：诗意-5",
+   "observed_rhyme_ok": true,
+   "observed_sticky_ok": false,
+   "actual_rel": "押韵",
+   "pred_rhyme": true,
+   "pred_sticky": false,
+   "pred_rel": "押韵",
+   "ocr_fixed_from": "为人性解耽佳句语不惊人死不休"
   }
  },
  "poets": {
@@ -8586,26 +11084,26 @@
   }
  },
  "stats": {
-  "picks": 260,
-  "rerolls": 509,
+  "picks": 327,
+  "rerolls": 653,
   "rel_stats": {
-   "转韵→转韵": 80,
-   "出韵→出韵": 15,
-   "押韵→押韵": 144,
+   "转韵→转韵": 95,
+   "出韵→出韵": 20,
+   "押韵→押韵": 190,
    "出韵→转韵": 1,
    "押韵→出韵": 3,
-   "转韵→出韵": 4,
+   "转韵→出韵": 5,
    "押韵→转韵": 1
   },
-  "chuyun_pending": 0,
+  "chuyun_pending": 1,
   "cost_increase": 2,
   "pool_note": "每次集句随机发一批可抽诗句；提示剩余诗句不足时自动退回重进（消耗灵犀）并主动换韵、优先清掉未收集的小诗句组。",
   "reroll_blocked": 3,
   "reenters": 1
  },
  "session": {
-  "last_text": "丁丁海女弄金环雀钗翘揭双翅关",
-  "last_pick_time": "2026-12-30 21:57:15"
+  "last_text": "晓看红湿处花重锦官城",
+  "last_pick_time": "2026-12-30 22:19:25"
  },
  "type_overrides": {
   "兰气熏山酌松声韵野弦": 2,
@@ -8633,7 +11131,14 @@
   "此曲只应天上有人间能得几回闻": 2,
   "安得务农息战斗普天无吏横索钱": 1,
   "荒戍落黄叶浩然离故关": 2,
-  "草绿萦新带榆青缀古钱": 1
+  "草绿萦新带榆青缀古钱": 1,
+  "感时花溅泪恨别鸟惊心": 3,
+  "洞庭秋月生湖心层波万顷如熔金": 2,
+  "夜发清溪向三峡思君不见下渝州": 2,
+  "朱门酒肉臭路有冻死骨": 4,
+  "江流石不转遗恨失吞吴": 4,
+  "晓看红湿处花重锦官城": 4,
+  "九族分离作楚囚深溪寂寞弦苦幽": 2
  },
  "rel_overrides": [
   [
@@ -8689,6 +11194,10 @@
   [
    "iao",
    "uang"
+  ],
+  [
+   "ang",
+   "in"
   ]
  ],
  "priority_poets": [
