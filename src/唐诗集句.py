@@ -142,6 +142,13 @@ TAP_BACK = (67, 55)        # 选择界面 左上角返回
 TAP_CONFIRM_OK = (663, 583)  # “放弃集句”确认弹窗 确定
 NO_LINES_MARKERS = ("剩余诗句不足", "没有多余", "无法集句")
 DEFAULT_SMALL_GROUP_MAX = 5  # 某韵组剩余未收集 <= 该值视为小诗句组，优先清掉
+CONSERVATIVE_COST = 7        # 集句消耗 >= 该值时进入保守模式
+CONSERVATIVE_LINGXI = 20     # 当前灵犀 < 该值时进入保守模式
+
+
+def conservative_mode(cost, lingxi):
+    """消耗涨到 7 或灵犀低于 20：只选押韵候选，关闭主动转韵/清小诗组/付费更换。"""
+    return int(cost or 0) >= CONSERVATIVE_COST or int(lingxi or 0) < CONSERVATIVE_LINGXI
 
 
 def now_str():
@@ -231,7 +238,8 @@ def parse_main(items):
 
 
 def parse_select(items, img):
-    out = {"prev": "", "cards": ["", "", ""], "reroll_raw": "", "free_left": None, "cards_ok": True}
+    out = {"prev": "", "cards": ["", "", ""], "reroll_raw": "", "free_left": None,
+           "current_lingxi": None, "cards_ok": True}
     # 上一联
     prev = sorted([i for i in items if 135 <= i["cy"] <= 200 and 400 <= i["cx"] <= 880
                    and "上一联" not in i["text"]], key=lambda d: d["cx"])
@@ -264,6 +272,9 @@ def parse_select(items, img):
     m = re.search(r"剩余次数[:：]?\s*(\d+)", out["reroll_raw"])
     if m:
         out["free_left"] = int(m.group(1))
+    m = re.search(r"当前为[:：]?\s*(\d+)", out["reroll_raw"])
+    if m:
+        out["current_lingxi"] = int(m.group(1))
     for c in out["cards"]:
         if not line_ok(c):
             out["cards_ok"] = False
@@ -509,8 +520,8 @@ def fmt_card(ev, prev_groups, prev_type):
         "(已收集)" if ev["collected"] else "(未收集)")
 
 
-def leave_select_and_reenter(db):
-    """退回主界面（确认放弃本次集句），再点集句重新进入，返回新的 SELECT 快照。"""
+def leave_select_to_main(db):
+    """从 SELECT 点返回并确认放弃，回到主界面，返回新的 MAIN 快照。"""
     adb_ctl.tap(*TAP_BACK)
     time.sleep(SLEEP_BACK)
     snap = observe()
@@ -529,6 +540,13 @@ def leave_select_and_reenter(db):
         adb_ctl.save_png(snap["img"], os.path.join(SHOT_DIR, "back_fail_%s.png" % time.strftime("%H%M%S")))
         raise RuntimeError("退回主界面失败: %s" % snap["state"])
     db["resources"].update({"main_" + k: v for k, v in snap["main"].items() if v is not None})
+    save_db(db)
+    return snap
+
+
+def leave_select_and_reenter(db):
+    """退回主界面（确认放弃本次集句），再点集句重新进入，返回新的 SELECT 快照。"""
+    snap = leave_select_to_main(db)
     lingxi = snap["main"].get("lingxi")
     cost = snap["main"].get("cost") or db["resources"].get("main_cost") or 8
     if lingxi is not None and lingxi < cost:
@@ -560,8 +578,12 @@ def do_step(db, args):
     LAST_SNAP["snap"] = None
     st = snap["state"]
     log("当前画面状态: %s" % st)
+    main_lingxi_before = None
+    main_cost_before = None
     if st == "MAIN":
         db["resources"].update({"main_" + k: v for k, v in snap["main"].items() if v is not None})
+        main_lingxi_before = snap["main"].get("lingxi")
+        main_cost_before = snap["main"].get("cost")
         adb_ctl.tap(*TAP_JJ)
         time.sleep(SLEEP_JJ)
         snap = observe_retry("SELECT")
@@ -594,8 +616,24 @@ def do_step(db, args):
     paid_rerolls = 0
     reentered = 0
     lingxi_now = db["resources"].get("main_lingxi") or 0
+    if main_lingxi_before is not None and main_cost_before is not None:
+        lingxi_now = max(0, int(main_lingxi_before) - int(main_cost_before))
+    if snap["sel"].get("current_lingxi") is not None:
+        lingxi_now = int(snap["sel"]["current_lingxi"])
+    conserve_logged = None
     while True:
         sel = snap["sel"]
+        if sel.get("current_lingxi") is not None:
+            lingxi_now = int(sel["current_lingxi"])
+        cost_now = int(db["resources"].get("main_cost") or 8)
+        conserve = conservative_mode(cost_now, lingxi_now)
+        if conserve != conserve_logged:
+            if conserve:
+                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<%d）→ 只选押韵，关闭主动转韵、清小诗句组和付费更换" % (
+                    cost_now, lingxi_now, CONSERVATIVE_COST, CONSERVATIVE_LINGXI))
+            else:
+                log("常规模式：集句消耗 %s / 当前灵犀 %s" % (cost_now, lingxi_now))
+            conserve_logged = conserve
         prev_text = sel["prev"]
         if line_ok(prev_text):
             prev_text = resolve_text(db, prev_text)
@@ -639,7 +677,7 @@ def do_step(db, args):
         # 已累计 1 次有惩罚出韵（再出韵一次就要涨消耗）→ 进入危险状态，禁止再拿出韵
         danger = (db["stats"].get("chuyun_pending", 0) or 0) >= 1
         cap = 30 if danger else args.max_reroll
-        can_paid = paid_rerolls < cap and lingxi > (10 if danger else args.safety)
+        can_paid = (not conserve) and paid_rerolls < cap and lingxi > (10 if danger else args.safety)
         prio_poets = set(db.get("priority_poets") or ("温庭筠", "鱼玄机", "张志和"))
 
         def eff_score(e):
@@ -703,7 +741,24 @@ def do_step(db, args):
                     small_group_max + 1 - uncollected_count(g), eff_score(e))
 
         action = None
-        if small_safe:
+        if conserve:
+            if good:
+                b = best_of(good, lambda e: (1 if e["sticky"] else 0, eff_score(e)))
+                action = ("pick", b["idx"], "保守模式：押韵+相粘")
+            elif rhyme_any:
+                b = best_of(rhyme_any, eff_score)
+                action = ("pick", b["idx"], "保守模式：押韵(不粘)，保住韵脚")
+            elif can_free:
+                action = ("reroll", None, "保守模式：无押韵，先用免费更换碰押韵")
+            else:
+                log("决策: stop (保守模式：无押韵候选，退回主界面停手)")
+                append_log({"t": now_str(), "type": "select", "prev": sel["prev"], "cards": sel["cards"],
+                            "reroll_raw": sel["reroll_raw"], "action": "stop", "idx": None,
+                            "why": "保守模式：无押韵候选，退回主界面停手"})
+                leave_select_to_main(db)
+                raise RuntimeError("STOP_CONSERVE: 保守模式（集句消耗 %s，灵犀 %s）下本轮无押韵候选，已退回主界面停止" % (
+                    cost_now, lingxi_now))
+        elif small_safe:
             b = best_of(small_safe, small_key)
             g = b.get("cand_group") or 0
             action = ("pick", b["idx"], "优先清小诗句组：%s组余%d句 %s%s" % (
@@ -774,6 +829,10 @@ def do_step(db, args):
                     adb_ctl.save_png(snap["img"], os.path.join(SHOT_DIR, "nolines_%s.png" % time.strftime("%H%M%S")))
                     db["stats"]["reroll_blocked"] = db["stats"].get("reroll_blocked", 0) + 1
                     reason = "提示:剩余诗句不足" if toast else "候选与灵犀均未变化"
+                    if conserve:
+                        log("更换被拒绝/无变化（%s），保守模式下直接退回主界面停手" % reason)
+                        leave_select_to_main(db)
+                        raise RuntimeError("STOP_CONSERVE: 保守模式下更换被拒绝（%s），已退回主界面停止" % reason)
                     log("更换被拒绝/无变化（%s），退回主界面并重新进入集句（主动换韵继续）" % reason)
                     if max_reenter > 0 and reentered >= max_reenter:
                         save_db(db)
@@ -788,6 +847,8 @@ def do_step(db, args):
             if not was_free:
                 paid_rerolls += 1
                 lingxi_now = max(0, lingxi_now - 1)
+            if snap["sel"].get("current_lingxi") is not None:
+                lingxi_now = int(snap["sel"]["current_lingxi"])
             continue
 
         # 选卡
