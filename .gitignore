@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 运行时生成内容
+data/logs/*
+!data/logs/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+*.tmp
+bot.log
+observations.jsonl
