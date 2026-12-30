@@ -143,12 +143,12 @@ TAP_CONFIRM_OK = (663, 583)  # “放弃集句”确认弹窗 确定
 NO_LINES_MARKERS = ("剩余诗句不足", "没有多余", "无法集句")
 DEFAULT_SMALL_GROUP_MAX = 5  # 某韵组剩余未收集 <= 该值视为小诗句组，优先清掉
 CONSERVATIVE_COST = 7        # 集句消耗 >= 该值时进入保守模式
-CONSERVATIVE_LINGXI = 20     # 当前灵犀 < 该值时进入保守模式
+CONSERVATIVE_LINGXI = 40     # 当前灵犀 <= 该值时进入保守模式
 
 
 def conservative_mode(cost, lingxi):
-    """消耗涨到 7 或灵犀低于 20：只选押韵候选，关闭主动转韵/清小诗组/付费更换。"""
-    return int(cost or 0) >= CONSERVATIVE_COST or int(lingxi or 0) < CONSERVATIVE_LINGXI
+    """消耗涨到 7 或灵犀降到 40 及以下：只选押韵候选，关闭主动转韵/清小诗组/付费更换。"""
+    return int(cost or 0) >= CONSERVATIVE_COST or int(lingxi or 0) <= CONSERVATIVE_LINGXI
 
 
 def now_str():
@@ -629,7 +629,7 @@ def do_step(db, args):
         conserve = conservative_mode(cost_now, lingxi_now)
         if conserve != conserve_logged:
             if conserve:
-                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<%d）→ 只选押韵，关闭主动转韵、清小诗句组和付费更换" % (
+                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<=%d）→ 只选押韵，关闭主动转韵、清小诗句组和付费更换" % (
                     cost_now, lingxi_now, CONSERVATIVE_COST, CONSERVATIVE_LINGXI))
             else:
                 log("常规模式：集句消耗 %s / 当前灵犀 %s" % (cost_now, lingxi_now))
