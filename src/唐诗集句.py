@@ -147,7 +147,7 @@ CONSERVATIVE_LINGXI = 40     # 当前灵犀 <= 该值时进入保守模式
 
 
 def conservative_mode(cost, lingxi):
-    """消耗涨到 7 或灵犀降到 40 及以下：只选押韵候选，关闭主动转韵/清小诗组/付费更换。"""
+    """消耗涨到 7 或灵犀降到 40 及以下：优先押韵，无押韵时转入池里剩余较多的大韵。"""
     return int(cost or 0) >= CONSERVATIVE_COST or int(lingxi or 0) <= CONSERVATIVE_LINGXI
 
 
@@ -629,7 +629,7 @@ def do_step(db, args):
         conserve = conservative_mode(cost_now, lingxi_now)
         if conserve != conserve_logged:
             if conserve:
-                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<=%d）→ 只选押韵，关闭主动转韵、清小诗句组和付费更换" % (
+                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<=%d）→ 优先押韵；无押韵时先免费更换，仍无则转池里剩余较多的大韵，关闭小诗句组优先和付费更换" % (
                     cost_now, lingxi_now, CONSERVATIVE_COST, CONSERVATIVE_LINGXI))
             else:
                 log("常规模式：集句消耗 %s / 当前灵犀 %s" % (cost_now, lingxi_now))
@@ -740,6 +740,21 @@ def do_step(db, args):
             return (1 if e["rhyme"] else 0, 1 if e["sticky"] else 0,
                     small_group_max + 1 - uncollected_count(g), eff_score(e))
 
+        def big_group_key(e):
+            """保守模式兜底：优先未收集存量多的大韵组，其次相粘面、转韵安全性和效果。"""
+            g = e.get("cand_group") or 0
+            un = uncollected_count(g)
+            ss = sticky_supply(g, e.get("type", 0))
+            return (
+                1 if un > small_group_max else 0,
+                un,
+                live_supply(g) + 0.5 * ss,
+                ss,
+                1 if e.get("near") else 0,
+                1 if e.get("sticky") else 0,
+                eff_score(e),
+            )
+
         action = None
         if conserve:
             if good:
@@ -751,13 +766,24 @@ def do_step(db, args):
             elif can_free:
                 action = ("reroll", None, "保守模式：无押韵，先用免费更换碰押韵")
             else:
-                log("决策: stop (保守模式：无押韵候选，退回主界面停手)")
-                append_log({"t": now_str(), "type": "select", "prev": sel["prev"], "cards": sel["cards"],
-                            "reroll_raw": sel["reroll_raw"], "action": "stop", "idx": None,
-                            "why": "保守模式：无押韵候选，退回主界面停手"})
-                leave_select_to_main(db)
-                raise RuntimeError("STOP_CONSERVE: 保守模式（集句消耗 %s，灵犀 %s）下本轮无押韵候选，已退回主界面停止" % (
-                    cost_now, lingxi_now))
+                # 保守模式不再直接停手：无押韵且免费次数用完时，转向当前池里还剩得较多的大韵组。
+                pool = [e for e in infos if e]
+                if danger:
+                    pool = zhuan  # 已有 1 次出韵时，只能安全转韵，禁止再出韵涨消耗
+                if pool:
+                    b = best_of(pool, big_group_key)
+                    g = b.get("cand_group") or 0
+                    action = ("pick", b["idx"], "保守模式：无押韵，转入较优大韵→%s组(未收集%d/总余%.1f句) %s%s" % (
+                        g, uncollected_count(g), live_supply(g), b["rel"],
+                        "/相粘" if b["sticky"] else ""))
+                else:
+                    log("决策: stop (保守模式：已累计1次出韵且无转韵大韵可走，退回主界面停手)")
+                    append_log({"t": now_str(), "type": "select", "prev": sel["prev"], "cards": sel["cards"],
+                                "reroll_raw": sel["reroll_raw"], "action": "stop", "idx": None,
+                                "why": "保守模式：已累计1次出韵且无转韵大韵可走，退回主界面停手"})
+                    leave_select_to_main(db)
+                    raise RuntimeError("STOP_CONSERVE: 保守模式（集句消耗 %s，灵犀 %s）下已累计1次出韵且无安全大韵可走，已退回主界面停止" % (
+                        cost_now, lingxi_now))
         elif small_safe:
             b = best_of(small_safe, small_key)
             g = b.get("cand_group") or 0
@@ -830,9 +856,9 @@ def do_step(db, args):
                     db["stats"]["reroll_blocked"] = db["stats"].get("reroll_blocked", 0) + 1
                     reason = "提示:剩余诗句不足" if toast else "候选与灵犀均未变化"
                     if conserve:
-                        log("更换被拒绝/无变化（%s），保守模式下直接退回主界面停手" % reason)
-                        leave_select_to_main(db)
-                        raise RuntimeError("STOP_CONSERVE: 保守模式下更换被拒绝（%s），已退回主界面停止" % reason)
+                        log("更换被拒绝/无变化（%s），保守模式不再停手，改为从当前候选选剩余较多的大韵" % reason)
+                        snap["sel"]["free_left"] = 0
+                        continue
                     log("更换被拒绝/无变化（%s），退回主界面并重新进入集句（主动换韵继续）" % reason)
                     if max_reenter > 0 and reentered >= max_reenter:
                         save_db(db)
