@@ -35,7 +35,57 @@ import adb_ctl  # noqa: E402
 import rhyme_data as rd  # noqa: E402
 import export_db as edb  # noqa: E402
 
-OCR = RapidOCR()
+
+def _cpu_threads():
+    """OCR 的 CPU 线程上限，避免 ONNX Runtime 默认吃满所有核心。"""
+    raw = os.environ.get("OCR_CPU_THREADS", "").strip()
+    if raw:
+        try:
+            return max(1, int(raw))
+        except ValueError:
+            pass
+    logical = os.cpu_count() or 1
+    if logical <= 2:
+        return 1
+    if logical <= 4:
+        return 2
+    if logical <= 12:
+        return 3
+    return 4
+
+
+def create_ocr():
+    """优先用 DirectML 把 OCR 推理放到显卡；不可用时回退到限线程 CPU。
+
+    OCR_DEVICE=auto（默认）| dml / gpu | cpu
+    """
+    mode = os.environ.get("OCR_DEVICE", "auto").strip().lower()
+    threads = _cpu_threads()
+    kwargs = {"intra_op_num_threads": threads, "inter_op_num_threads": 1}
+    if mode not in ("cpu", "off", "0") and sys.platform == "win32":
+        try:
+            import onnxruntime as ort
+            if "DmlExecutionProvider" in ort.get_available_providers():
+                ocr = RapidOCR(det_use_dml=True, rec_use_dml=True, cls_use_dml=False, **kwargs)
+                det_ep = ocr.text_det.infer.session.get_providers()
+                rec_ep = ocr.text_rec.session.session.get_providers()
+                if det_ep and rec_ep and det_ep[0] == "DmlExecutionProvider" and rec_ep[0] == "DmlExecutionProvider":
+                    print("[OCR] 使用 DirectML 显卡推理（CPU 线程上限 %d）" % threads)
+                    return ocr, "DirectML"
+                print("[OCR] DirectML 未生效（det=%s, rec=%s），回退 CPU" % (det_ep, rec_ep))
+            else:
+                print("[OCR] 未安装 onnxruntime-directml，使用 CPU；执行 pip install onnxruntime-directml 可启用显卡加速")
+        except Exception as exc:
+            print("[OCR] DirectML 初始化失败，回退 CPU：%s" % exc)
+    elif mode in ("dml", "gpu"):
+        print("[OCR] DirectML 仅支持 Windows，回退 CPU")
+    print("[OCR] 使用 CPU 推理（线程上限 %d）" % threads)
+    return RapidOCR(det_use_dml=False, rec_use_dml=False, cls_use_dml=False, **kwargs), "CPU"
+
+
+# 限制 OpenCV 内部线程，避免和 OCR 抢 CPU
+cv2.setNumThreads(max(1, int(os.environ.get("CV2_THREADS", "1"))))
+OCR, OCR_BACKEND = create_ocr()
 
 ATTR_NAMES = ["发展年数", "发展时间", "战斗力", "灵犀", "诗意", "民心", "腐化", "威望", "军心"]
 

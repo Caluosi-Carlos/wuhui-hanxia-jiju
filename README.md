@@ -12,6 +12,8 @@
 
 * 押韵判断：内置中华新韵十四韵逐字表 + 无奖惩转韵组表，支持多音字和标点 / OCR 纠错
 
+* 显卡 OCR 加速：Windows 下自动用 DirectML 将 OCR 推理放到 GPU（与 MAA 同款思路），CPU 只做解析与流程控制；无 DirectML 时自动回退到限线程 CPU
+
 * 实时策略：优先「押韵 + 相粘」→「押韵不粘」→ 免费更换 → 依实时存量选择转韵 / 付费更换；出韵 1 次后禁止再出韵（`STOP_DANGER` 保护）
 
 * 数据库与导出：自动记录诗句、韵脚、押韵组、相粘型、效果、诗人、统计与校准结果，并导出 4 张 CSV 表
@@ -94,7 +96,7 @@ opencv-python
 pillow
 pypinyin
 rapidocr-onnxruntime
-onnxruntime
+onnxruntime-directml   # Windows 显卡推理（DirectML）
 ```
 
 ## 安装
@@ -105,7 +107,11 @@ onnxruntime
 git clone <你的仓库地址>
 cd 无悔华夏集句
 pip install -r requirements.txt
+# Windows 若之前装过 CPU 版 onnxruntime，需让 DirectML 版最后覆盖：
+pip install --force-reinstall onnxruntime-directml
 ```
+
+启动时脚本会打印 `[OCR] 使用 DirectML 显卡推理` 或 `[OCR] 使用 CPU 推理`。如需强制测试 CPU 模式，可设环境变量 `OCR_DEVICE=cpu`。
 
 ## 配置
 
@@ -119,6 +125,8 @@ pip install -r requirements.txt
 | `MUMU_ADB`        | `%MUMU_HOME%\nx_device\15.0\shell\adb.exe`                       | adb 路径    |
 | `MUMU_RENDER_DLL` | `%MUMU_HOME%\nx_device\15.0\shell\sdk\external_renderer_ipc.dll` | 渲染接口 DLL  |
 | `MUMU_SERIAL`     | `127.0.0.1:5555`                                                 | adb 设备地址  |
+| `OCR_DEVICE`      | `auto`                                                           | `auto` 优先 DirectML，`cpu` 强制 CPU，`dml` 仅显卡 |
+| `OCR_CPU_THREADS` | 自动（最多 4）                                                   | 限制 OCR 的 CPU 线程上限 |
 
 如果 MuMu 安装在其他目录，设置 `MUMU_HOME` 即可，例如 PowerShell：
 

@@ -1,5 +1,12 @@
 # 更新日志
 
+## 2026-12-30（性能优化）
+
+- OCR 优先使用 DirectML 显卡推理（与 MAA 相同思路：ONNX Runtime + DirectML），不可用时自动回退 CPU
+- CPU 回退模式限制 ONNX Runtime 线程数（最多 4）并限制 OpenCV 内部线程，降低 CPU 占用
+- 新增 `OCR_DEVICE` / `OCR_CPU_THREADS` / `CV2_THREADS` 环境变量；Windows 依赖改为 `onnxruntime-directml`
+- README 补充 Windows 显卡加速安装说明与启动日志说明
+
 ## 2026-12-30
 
 - 建立标准 GitHub 仓库结构：`src/` 核心脚本、`tools/` 分析工具、`data/` 数据库与导出表、`docs/` 说明与参考图
