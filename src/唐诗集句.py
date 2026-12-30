@@ -147,7 +147,7 @@ CONSERVATIVE_LINGXI = 40     # 当前灵犀 <= 该值时进入保守模式
 
 
 def conservative_mode(cost, lingxi):
-    """消耗涨到 7 或灵犀降到 40 及以下：优先押韵，无押韵时转入池里剩余较多的大韵。"""
+    """消耗涨到 7 或灵犀降到 40 及以下：优先押韵，无押韵时低灵犀也继续刷新寻找，最后转大韵不停手。"""
     return int(cost or 0) >= CONSERVATIVE_COST or int(lingxi or 0) <= CONSERVATIVE_LINGXI
 
 
@@ -615,6 +615,7 @@ def do_step(db, args):
     rerolls_done = 0
     paid_rerolls = 0
     reentered = 0
+    reroll_unavailable = False
     lingxi_now = db["resources"].get("main_lingxi") or 0
     if main_lingxi_before is not None and main_cost_before is not None:
         lingxi_now = max(0, int(main_lingxi_before) - int(main_cost_before))
@@ -629,7 +630,7 @@ def do_step(db, args):
         conserve = conservative_mode(cost_now, lingxi_now)
         if conserve != conserve_logged:
             if conserve:
-                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<=%d）→ 优先押韵；无押韵时先免费更换，仍无则转池里剩余较多的大韵，关闭小诗句组优先和付费更换" % (
+                log("保守模式：集句消耗 %s / 当前灵犀 %s（消耗>=%d 或灵犀<=%d）→ 优先押韵；无押韵继续刷新找，灵犀不足时用剩余灵犀付费刷新；仍找不到再转池里剩余较多的大韵，不自动停手" % (
                     cost_now, lingxi_now, CONSERVATIVE_COST, CONSERVATIVE_LINGXI))
             else:
                 log("常规模式：集句消耗 %s / 当前灵犀 %s" % (cost_now, lingxi_now))
@@ -677,7 +678,11 @@ def do_step(db, args):
         # 已累计 1 次有惩罚出韵（再出韵一次就要涨消耗）→ 进入危险状态，禁止再拿出韵
         danger = (db["stats"].get("chuyun_pending", 0) or 0) >= 1
         cap = 30 if danger else args.max_reroll
-        can_paid = (not conserve) and paid_rerolls < cap and lingxi > (10 if danger else args.safety)
+        if conserve:
+            # 保守模式：不设常规安全线，只要还有灵犀就允许 1 灵犀刷新继续找；刷到灵犀为 0 才停刷。
+            can_paid = (not reroll_unavailable) and lingxi > 0
+        else:
+            can_paid = (not reroll_unavailable) and paid_rerolls < cap and lingxi > (10 if danger else args.safety)
         prio_poets = set(db.get("priority_poets") or ("温庭筠", "鱼玄机", "张志和"))
 
         def eff_score(e):
@@ -765,25 +770,23 @@ def do_step(db, args):
                 action = ("pick", b["idx"], "保守模式：押韵(不粘)，保住韵脚")
             elif can_free:
                 action = ("reroll", None, "保守模式：无押韵，先用免费更换碰押韵")
+            elif can_paid:
+                action = ("reroll", None, "保守模式：无押韵，花1灵犀刷新继续找押韵(当前灵犀%d)" % lingxi_now)
             else:
-                # 保守模式不再直接停手：无押韵且免费次数用完时，转向当前池里还剩得较多的大韵组。
+                # 保守模式彻底不停手：无押韵且没有刷新手段时，转向池里剩余较多的大韵。
                 pool = [e for e in infos if e]
+                if not pool:
+                    raise RuntimeError("三张候选均无法识别: %s" % sel["cards"])
                 if danger:
-                    pool = zhuan  # 已有 1 次出韵时，只能安全转韵，禁止再出韵涨消耗
-                if pool:
-                    b = best_of(pool, big_group_key)
-                    g = b.get("cand_group") or 0
-                    action = ("pick", b["idx"], "保守模式：无押韵，转入较优大韵→%s组(未收集%d/总余%.1f句) %s%s" % (
-                        g, uncollected_count(g), live_supply(g), b["rel"],
-                        "/相粘" if b["sticky"] else ""))
-                else:
-                    log("决策: stop (保守模式：已累计1次出韵且无转韵大韵可走，退回主界面停手)")
-                    append_log({"t": now_str(), "type": "select", "prev": sel["prev"], "cards": sel["cards"],
-                                "reroll_raw": sel["reroll_raw"], "action": "stop", "idx": None,
-                                "why": "保守模式：已累计1次出韵且无转韵大韵可走，退回主界面停手"})
-                    leave_select_to_main(db)
-                    raise RuntimeError("STOP_CONSERVE: 保守模式（集句消耗 %s，灵犀 %s）下已累计1次出韵且无安全大韵可走，已退回主界面停止" % (
-                        cost_now, lingxi_now))
+                    safe_pool = [e for e in pool if e.get("near")]
+                    if safe_pool:
+                        pool = safe_pool
+                b = best_of(pool, big_group_key)
+                g = b.get("cand_group") or 0
+                action = ("pick", b["idx"], "保守模式：无押韵且无法继续刷新，转入较优大韵→%s组(未收集%d/总余%.1f句) %s%s%s" % (
+                    g, uncollected_count(g), live_supply(g), b["rel"],
+                    "/相粘" if b["sticky"] else "",
+                    "【已累计1次出韵，无安全转韵可选】" if danger and not b.get("near") else ""))
         elif small_safe:
             b = best_of(small_safe, small_key)
             g = b.get("cand_group") or 0
@@ -856,7 +859,8 @@ def do_step(db, args):
                     db["stats"]["reroll_blocked"] = db["stats"].get("reroll_blocked", 0) + 1
                     reason = "提示:剩余诗句不足" if toast else "候选与灵犀均未变化"
                     if conserve:
-                        log("更换被拒绝/无变化（%s），保守模式不再停手，改为从当前候选选剩余较多的大韵" % reason)
+                        log("更换被拒绝/无变化（%s），保守模式不再停手，标记刷新不可用并改选当前候选中的较优大韵" % reason)
+                        reroll_unavailable = True
                         snap["sel"]["free_left"] = 0
                         continue
                     log("更换被拒绝/无变化（%s），退回主界面并重新进入集句（主动换韵继续）" % reason)
