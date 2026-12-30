@@ -5,7 +5,7 @@
   python 唐诗集句.py inspect          # 只看当前画面并解析
   python 唐诗集句.py step             # 执行一次完整集句（必要时自动点 集句/更换/确定）
   python 唐诗集句.py run --steps 10   # 连续自动集句 N 次
-  python 唐诗集句.py                  # 直接运行默认 run：不设轮数上限，直到诗库抽空/触发保护
+  python 唐诗集句.py                  # 直接运行默认 run：不设轮数上限，直到灵犀不足/触发保护
 """
 import argparse
 import datetime
@@ -138,6 +138,10 @@ TAP_CARD_X = 640
 TAP_JJ = (1185, 610)       # 主界面 集句
 TAP_REROLL = (1200, 612)   # 选择界面 更换
 TAP_OK = (640, 637)        # 结果界面 确定
+TAP_BACK = (67, 55)        # 选择界面 左上角返回
+TAP_CONFIRM_OK = (663, 583)  # “放弃集句”确认弹窗 确定
+NO_LINES_MARKERS = ("剩余诗句不足", "没有多余", "无法集句")
+DEFAULT_SMALL_GROUP_MAX = 5  # 某韵组剩余未收集 <= 该值视为小诗句组，优先清掉
 
 
 def now_str():
@@ -187,18 +191,26 @@ def extract_cn(s):
     return "".join(ch for ch in s if "\u4e00" <= ch <= "\u9fff")
 
 
+def has_no_lines(items):
+    """画面是否提示没有多余诗句（剩余诗句不足，无法集句）。"""
+    joined = "|".join(i.get("text", "") for i in items)
+    return any(k in joined for k in NO_LINES_MARKERS)
+
+
 def classify(items):
     texts = [i["text"] for i in items]
     joined = "|".join(texts)
+    if any("放弃集句" in t or "确认放弃" in t for t in texts):
+        return "ABANDON"
     if any("确定" in t for t in texts) and (
             any(k in joined for k in ["押韵", "相粘", "不粘", "诗句效果", "全新诗句"])):
         return "RESULT"
     if any("上一联" in t for t in texts):
         return "SELECT"
-    if any("当前为" in t for t in texts) or (any("灵犀-" in t for t in texts) and any("诗意" in t for t in texts)):
-        return "MAIN"
     if any("灵犀不足" in t for t in texts):
         return "NO_LINGXI"
+    if any("当前为" in t for t in texts) or (any("灵犀-" in t for t in texts) and any("诗意" in t for t in texts)):
+        return "MAIN"
     return "UNKNOWN"
 
 
@@ -349,6 +361,8 @@ SLEEP_CARD1 = 0.70   # 第一次点卡片（出预览）
 SLEEP_CARD2 = 0.85   # 第二次点卡片（确认）
 SLEEP_OK = 1.00      # 点确定后
 SLEEP_RETRY = 0.60   # 状态没切过来时的补等
+SLEEP_BACK = 0.70    # 选择界面点返回后
+SLEEP_CONFIRM = 1.10  # 确认放弃集句后
 
 
 def observe_retry(pred_state, retry=1):
@@ -476,6 +490,8 @@ def choose(sel, db, prev_text=None, max_reroll=3, safety=4):
         ev["raw_text"] = raw_t
         ev["known"] = t in db["lines"]
         ev["collected"] = db["lines"].get(t, {}).get("collected", False)
+        ev["uncollected"] = not ev["collected"]
+        ev["cand_group"] = ev.get("relinfo", {}).get("cand_group") or (ev["groups"][0] if ev["groups"] else 0)
         infos.append(ev)
     return infos, prev_groups, prev_type
 
@@ -490,7 +506,47 @@ def fmt_card(ev, prev_groups, prev_type):
         ev.get("relinfo", {}).get("prev_final", "?"), tgt,
         "共享" + str(ev.get("relinfo", {}).get("shared", [])),
         ev["type"], prev_type, rel, "√" if ev["sticky"] else "×",
-        "(已收集)" if ev["collected"] else "")
+        "(已收集)" if ev["collected"] else "(未收集)")
+
+
+def leave_select_and_reenter(db):
+    """退回主界面（确认放弃本次集句），再点集句重新进入，返回新的 SELECT 快照。"""
+    adb_ctl.tap(*TAP_BACK)
+    time.sleep(SLEEP_BACK)
+    snap = observe()
+    for _ in range(3):
+        if snap["state"] == "ABANDON":
+            log("弹出放弃集句确认框，点确定返回主界面")
+            adb_ctl.tap(*TAP_CONFIRM_OK)
+            time.sleep(SLEEP_CONFIRM)
+            snap = observe()
+            continue
+        if snap["state"] == "MAIN":
+            break
+        time.sleep(SLEEP_RETRY)
+        snap = observe()
+    if snap["state"] != "MAIN":
+        adb_ctl.save_png(snap["img"], os.path.join(SHOT_DIR, "back_fail_%s.png" % time.strftime("%H%M%S")))
+        raise RuntimeError("退回主界面失败: %s" % snap["state"])
+    db["resources"].update({"main_" + k: v for k, v in snap["main"].items() if v is not None})
+    lingxi = snap["main"].get("lingxi")
+    cost = snap["main"].get("cost") or db["resources"].get("main_cost") or 8
+    if lingxi is not None and lingxi < cost:
+        raise RuntimeError("STOP_NO_LINGXI: 退回主界面后灵犀不足（%s < %s），停止重进" % (lingxi, cost))
+    log("已退回主界面（灵犀 %s，集句消耗 %s），重新点集句换一批" % (lingxi, cost))
+    adb_ctl.tap(*TAP_JJ)
+    time.sleep(SLEEP_JJ)
+    snap = observe_retry("SELECT", retry=2)
+    if snap["state"] == "NO_LINGXI":
+        raise RuntimeError("STOP_NO_LINGXI: 重进集句时灵犀不足")
+    if snap["state"] != "SELECT":
+        adb_ctl.save_png(snap["img"], os.path.join(SHOT_DIR, "back_fail_%s.png" % time.strftime("%H%M%S")))
+        raise RuntimeError("退回后重进集句失败: %s" % snap["state"])
+    if lingxi is not None:
+        db["resources"]["main_lingxi"] = max(0, int(lingxi) - int(cost))
+    db["stats"]["reenters"] = db["stats"].get("reenters", 0) + 1
+    save_db(db)
+    return snap
 
 
 def do_step(db, args):
@@ -519,13 +575,24 @@ def do_step(db, args):
 
     # 实时剩余存量表：未收集 1 分，已收集仍会再出现但降到 0.15 分（决定转韵/兜底往哪个韵组走）
     supply_tab = {}
+    uncollected_tab = {}
     for tt, vv in db["lines"].items():
         gs = rd.couplet_rhyme_groups(tt)
         if gs:
             supply_tab[gs[0]] = supply_tab.get(gs[0], 0.0) + (0.15 if vv.get("collected") else 1.0)
+            if not vv.get("collected"):
+                uncollected_tab[gs[0]] = uncollected_tab.get(gs[0], 0) + 1
+    small_group_max = getattr(args, "small_group_max", DEFAULT_SMALL_GROUP_MAX)
+    max_reenter = getattr(args, "max_reenter", 5)
+    small_left = {g: n for g, n in sorted(uncollected_tab.items()) if 0 < n <= small_group_max}
+    if small_left:
+        log("未收集诗句 %d 句；小诗句组(余<=%d): %s" % (
+            sum(uncollected_tab.values()), small_group_max,
+            ", ".join("%d组余%d" % (g, n) for g, n in small_left.items())))
 
     rerolls_done = 0
     paid_rerolls = 0
+    reentered = 0
     lingxi_now = db["resources"].get("main_lingxi") or 0
     while True:
         sel = snap["sel"]
@@ -585,54 +652,100 @@ def do_step(db, args):
                 sc += 120
             return sc
 
+        def uncollected_count(group):
+            return uncollected_tab.get(group, 0)
+
+        def is_small_group(group):
+            n = uncollected_count(group)
+            return 0 < n <= small_group_max
+
+        small_uncollected = []
+        for tt, vv in db["lines"].items():
+            gs = rd.couplet_rhyme_groups(tt)
+            if not vv.get("collected") and gs and is_small_group(gs[0]):
+                small_uncollected.append(tt)
+        reach_cache = {}
+
+        def reach_small_after(text):
+            """选了这联后，下一轮能通过“转韵”接到多少句未收集的小诗句组。"""
+            if text in reach_cache:
+                return reach_cache[text]
+            n = 0
+            for uu in small_uncollected:
+                if uu != text and rd.rhyme_relation(text, uu)["rel"] == "转韵":
+                    n += 1
+            reach_cache[text] = n
+            return n
+
         def zhuan_key(e):
-            # 动态大组优先：按实时剩余存量 + 下一轮可相粘的存量排序，其次效果收益
-            tgt = e["relinfo"]["cand_group"]
+            # 主动换韵落点：优先直接进小诗句组，其次能通向小诗句组的组，再按余量/相粘/效果
+            tgt = e.get("cand_group") or e.get("relinfo", {}).get("cand_group", 0)
             sup = live_supply(tgt)
             ss = sticky_supply(tgt, e.get("type", 0))
-            return (sup + 0.5 * ss, sup, eff_score(e), 1 if e["sticky"] else 0)
+            un = uncollected_count(tgt)
+            direct = 1 if (e.get("uncollected") and 0 < un <= small_group_max) else 0
+            in_small = 1 if (0 < un <= small_group_max) else 0
+            finish = (small_group_max + 1 - un) if in_small else 0
+            gate = reach_small_after(e["text"])
+            return (direct, in_small, gate, finish, sup + 0.5 * ss, sup, eff_score(e),
+                    1 if e["sticky"] else 0)
 
         def best_of(lst, keyfn):
             return sorted(lst, key=keyfn, reverse=True)[0]
 
+        # 小诗句组优先：未收集且属于小余量组，只要押韵或转韵（不出韵）就优先清掉
+        small_safe = [e for e in (rhyme_any + zhuan)
+                      if e.get("uncollected") and is_small_group(e.get("cand_group") or 0)]
+
+        def small_key(e):
+            g = e.get("cand_group") or 0
+            return (1 if e["rhyme"] else 0, 1 if e["sticky"] else 0,
+                    small_group_max + 1 - uncollected_count(g), eff_score(e))
+
         action = None
-        if good:
+        if small_safe:
+            b = best_of(small_safe, small_key)
+            g = b.get("cand_group") or 0
+            action = ("pick", b["idx"], "优先清小诗句组：%s组余%d句 %s%s" % (
+                g, uncollected_count(g), b["rel"], "/相粘" if b["sticky"] else ""))
+        elif good:
             b = best_of(good, lambda e: (1 if e["sticky"] else 0, eff_score(e)))
             action = ("pick", b["idx"], "押韵+相粘")
         elif rhyme_any:
             b = best_of(rhyme_any, eff_score)
             action = ("pick", b["idx"], "押韵(不粘)，保住韵脚")
+        elif zhuan:
+            # 无押韵时主动换韵，不再先烧免费/付费更换死磕当前韵组
+            zbest = best_of(zhuan, zhuan_key)
+            tgt = zbest.get("cand_group") or 0
+            action = ("pick", zbest["idx"], "无押韵，主动换韵→%s组(未收集%d/总余%.1f句)%s%s" % (
+                tgt, uncollected_count(tgt), live_supply(tgt),
+                "/相粘" if zbest["sticky"] else "",
+                "，可通向小诗句组%d句" % reach_small_after(zbest["text"])
+                if reach_small_after(zbest["text"]) else ""))
+        elif can_free:
+            action = ("reroll", None, "无押韵/转韵，先用免费更换")
+        elif can_paid:
+            action = ("reroll", None, "无押韵/转韵，付费更换碰押韵(%d/%d)%s" % (
+                paid_rerolls + 1, cap, "【危险：禁止出韵】" if danger else ""))
+        elif danger:
+            save_db(db)
+            raise RuntimeError("STOP_DANGER: 已累计1次出韵，本轮换不到押韵/转韵，停止以免消耗上涨")
         else:
-            zbest = best_of(zhuan, zhuan_key) if zhuan else None
-            ztsz = live_supply(zbest["relinfo"]["cand_group"]) if zbest else 0.0
-            if can_free:
-                action = ("reroll", None, "无押韵，先用免费更换")
-            elif zhuan and cur_size < 6:
-                action = ("pick", zbest["idx"], "小韵组(余%.1f句)不留，转韵→%s组(余%.1f句)%s" % (
-                    cur_size, zbest["relinfo"]["cand_group"], ztsz, "/相粘" if zbest["sticky"] else ""))
-            elif can_paid:
-                # 大韵组里押韵概率高，花 1 灵犀换 3 张比接受转韵划算
-                action = ("reroll", None, "无押韵，付费更换碰押韵(%d/%d)%s" % (
-                    paid_rerolls + 1, cap, "【危险：禁止出韵】" if danger else ""))
-            elif zhuan:
-                action = ("pick", zbest["idx"], "换不到押韵，转韵→%s组(余%.1f句)%s" % (
-                    zbest["relinfo"]["cand_group"], ztsz, "/相粘" if zbest["sticky"] else ""))
-            elif danger:
-                save_db(db)
-                raise RuntimeError("STOP_DANGER: 已累计1次出韵，本轮换不到押韵/转韵，停止以免消耗上涨")
-            else:
-                # 被迫出韵：选实时剩余最多、下一轮最可能押韵+相粘的韵组
-                cand = [e for e in infos if e]
-                if not cand:
-                    raise RuntimeError("三张候选均无法识别: %s" % sel["cards"])
-                cand = sorted(cand, key=lambda e: (
-                    live_supply(e["relinfo"]["cand_group"]) + 0.5 * sticky_supply(
-                        e["relinfo"]["cand_group"], e.get("type", 0)),
-                    live_supply(e["relinfo"]["cand_group"]), eff_score(e),
-                    1 if e["sticky"] else 0), reverse=True)
-                action = ("pick", cand[0]["idx"], "无解，出韵兜底→%s组(余%.1f句)%s" % (
-                    cand[0]["relinfo"]["cand_group"], live_supply(cand[0]["relinfo"]["cand_group"]),
-                    "/相粘" if cand[0]["sticky"] else ""))
+            # 被迫出韵：优先清掉未收集的小诗句组，其次选实时剩余最多、下一轮最可能押韵+相粘的韵组
+            cand = [e for e in infos if e]
+            if not cand:
+                raise RuntimeError("三张候选均无法识别: %s" % sel["cards"])
+            cand = sorted(cand, key=lambda e: (
+                1 if (e.get("uncollected") and is_small_group(e.get("cand_group") or 0)) else 0,
+                live_supply(e.get("cand_group") or 0) + 0.5 * sticky_supply(
+                    e.get("cand_group") or 0, e.get("type", 0)),
+                live_supply(e.get("cand_group") or 0), eff_score(e),
+                1 if e["sticky"] else 0), reverse=True)
+            g = cand[0].get("cand_group") or 0
+            action = ("pick", cand[0]["idx"], "无解，出韵兜底→%s组(未收集%d/余%.1f句)%s" % (
+                g, uncollected_count(g), live_supply(g),
+                "/相粘" if cand[0]["sticky"] else ""))
 
         log("决策: %s (%s)" % (action[0], action[2]))
         append_log({"t": now_str(), "type": "select", "prev": sel["prev"], "cards": sel["cards"],
@@ -649,23 +762,28 @@ def do_step(db, args):
                 raise RuntimeError("更换后画面异常: %s" % snap["state"])
             # 检测“更换被游戏拒绝/没反应”：提示剩余诗句不足，或候选+灵犀+免费次数全都没变
             new_sig = (tuple(snap["sel"]["cards"]), snap["sel"]["reroll_raw"], snap["sel"].get("free_left"))
-            toast = any("剩余诗句不足" in it.get("text", "") for it in snap.get("items", []))
+            toast = has_no_lines(snap.get("items", []))
             if new_sig == old_sig or toast:
                 time.sleep(0.8)
                 snap = observe()
                 if snap["state"] != "SELECT":
                     raise RuntimeError("更换后画面异常: %s" % snap["state"])
                 new_sig = (tuple(snap["sel"]["cards"]), snap["sel"]["reroll_raw"], snap["sel"].get("free_left"))
-                toast = any("剩余诗句不足" in it.get("text", "") for it in snap.get("items", []))
+                toast = has_no_lines(snap.get("items", []))
                 if new_sig == old_sig or toast:
                     adb_ctl.save_png(snap["img"], os.path.join(SHOT_DIR, "nolines_%s.png" % time.strftime("%H%M%S")))
                     db["stats"]["reroll_blocked"] = db["stats"].get("reroll_blocked", 0) + 1
-                    save_db(db)
-                    log("更换无效（%s，候选/灵犀未变化）" % ("提示剩余诗句不足" if toast else "无变化"))
-                    # 已查明机制：每次集句只发一批不重复的剩余诗句（本账号只剩约14联），发完就锁更换并提示剩余诗句不足。
-                    # 放弃重进只是把同一批剩余诗句重新洗牌，还多烧一次集句灵犀，所以不再自动重进，直接停止。
-                    raise RuntimeError("STOP_NO_LINES: 更换被拒绝/画面未变化（%s），本轮可抽诗句已发完" % (
-                        "提示:剩余诗句不足" if toast else "候选与灵犀均未变化"))
+                    reason = "提示:剩余诗句不足" if toast else "候选与灵犀均未变化"
+                    log("更换被拒绝/无变化（%s），退回主界面并重新进入集句（主动换韵继续）" % reason)
+                    if max_reenter > 0 and reentered >= max_reenter:
+                        save_db(db)
+                        raise RuntimeError("STOP_NO_LINES: 连续重进 %d 次仍无法更换（%s）" % (reentered, reason))
+                    snap = leave_select_and_reenter(db)
+                    reentered += 1
+                    rerolls_done = 0
+                    paid_rerolls = 0
+                    lingxi_now = db["resources"].get("main_lingxi") or 0
+                    continue
             db["stats"]["rerolls"] += 1
             if not was_free:
                 paid_rerolls += 1
@@ -802,11 +920,15 @@ def do_step(db, args):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="无悔华夏 唐诗集句 自动脚本（不带参数时默认 run，不设轮数上限，直到诗库抽空或触发保护）")
+    ap = argparse.ArgumentParser(description="无悔华夏 唐诗集句 自动脚本（不带参数时默认 run；无多余诗句时自动退回重进并主动换韵）")
     ap.add_argument("cmd", nargs="?", default="run", choices=["inspect", "step", "run"])
-    ap.add_argument("--steps", type=int, default=0, help="最多执行 N 次；0 或不填表示一直跑到诗库抽空/触发保护")
+    ap.add_argument("--steps", type=int, default=0, help="最多执行 N 次；0 或不填表示一直跑到灵犀不足/触发保护")
     ap.add_argument("--max-reroll", type=int, default=6)
     ap.add_argument("--safety", type=int, default=20)
+    ap.add_argument("--small-group-max", type=int, default=DEFAULT_SMALL_GROUP_MAX,
+                    help="某韵组剩余未收集 <= N 句视为小诗句组，优先清掉（默认 5）")
+    ap.add_argument("--max-reenter", type=int, default=5,
+                    help="连续提示剩余诗句不足时，最多退回重进几次；0 表示不限（默认 5）")
     args = ap.parse_args()
 
     db = load_db()
